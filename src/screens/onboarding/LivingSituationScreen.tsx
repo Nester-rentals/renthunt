@@ -38,23 +38,23 @@ export const LivingSituationScreen = () => {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col p-6">
+    <div className="min-h-screen flex flex-col p-6 bg-gradient-to-br from-indigo-50 via-white to-blue-50">
       {/* Header */}
       <div className="mb-8">
         <div className="flex items-center justify-between mb-4">
           <button
             onClick={() => navigate('/onboarding')}
-            className="text-gray-600 hover:text-gray-900"
+            className="text-gray-600 hover:text-gray-900 font-medium"
           >
             ← Back
           </button>
           <span className="text-sm text-gray-500">Step 1 of 6</span>
         </div>
         
-        <h1 className="text-3xl font-bold text-gray-900 mb-2">
+        <h1 className="text-4xl font-bold text-gray-900 mb-3 tracking-tight">
           What's your living situation?
         </h1>
-        <p className="text-gray-600">
+        <p className="text-gray-600 text-lg">
           This helps us match you with the right apartments
         </p>
       </div>
@@ -63,35 +63,26 @@ export const LivingSituationScreen = () => {
       <div className="flex-1 space-y-4">
         {situations.map((situation) => {
           const Icon = situation.icon;
-          const colorClasses = {
-            blue: 'bg-blue-50 border-blue-200 hover:bg-blue-100 hover:border-blue-300',
-            green: 'bg-green-50 border-green-200 hover:bg-green-100 hover:border-green-300',
-            purple: 'bg-purple-50 border-purple-200 hover:bg-purple-100 hover:border-purple-300',
-          };
 
           return (
             <button
               key={situation.id}
               onClick={() => handleSelection(situation.id)}
-              className={`w-full p-6 rounded-xl border-2 transition-all text-left ${
-                colorClasses[situation.color as keyof typeof colorClasses]
-              }`}
+              className="w-full p-8 rounded-2xl border-2 border-white bg-white shadow-lg hover:shadow-2xl transition-all duration-300 text-left hover:scale-105 transform hover:-translate-y-1"
             >
-              <div className="flex items-start gap-4">
-                <div className={`p-3 rounded-lg ${
-                  situation.color === 'blue' ? 'bg-blue-100' :
-                  situation.color === 'green' ? 'bg-green-100' : 'bg-purple-100'
+              <div className="flex items-start gap-5">
+                <div className={`p-4 rounded-xl shadow-md ${
+                  situation.color === 'blue' ? 'bg-gradient-to-br from-blue-500 to-blue-600' :
+                  situation.color === 'green' ? 'bg-gradient-to-br from-green-500 to-green-600' : 
+                  'bg-gradient-to-br from-purple-500 to-purple-600'
                 }`}>
-                  <Icon className={`w-6 h-6 ${
-                    situation.color === 'blue' ? 'text-blue-600' :
-                    situation.color === 'green' ? 'text-green-600' : 'text-purple-600'
-                  }`} />
+                  <Icon className="w-8 h-8 text-white" />
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-lg font-semibold text-gray-900 mb-1">
+                  <h3 className="text-xl font-bold text-gray-900 mb-2">
                     {situation.title}
                   </h3>
-                  <p className="text-sm text-gray-600">
+                  <p className="text-base text-gray-600">
                     {situation.description}
                   </p>
                 </div>
@@ -103,8 +94,8 @@ export const LivingSituationScreen = () => {
 
       {/* Progress Bar */}
       <div className="mt-6">
-        <div className="h-2 bg-gray-200 rounded-full overflow-hidden">
-          <div className="h-full bg-blue-600 rounded-full" style={{ width: '16.67%' }} />
+        <div className="h-3 bg-gray-200 rounded-full overflow-hidden shadow-inner">
+          <div className="h-full bg-gradient-to-r from-indigo-600 to-blue-500 rounded-full transition-all duration-500" style={{ width: '16.67%' }} />
         </div>
       </div>
     </div>

@@ -38,23 +38,23 @@ export const LocationScreen = () => {
   const isValid = city && neighborhoods.length > 0;
 
   return (
-    <div className="min-h-screen flex flex-col p-6">
+    <div className="min-h-screen flex flex-col p-6 bg-gradient-to-br from-indigo-50 via-white to-blue-50">
       {/* Header */}
       <div className="mb-8">
         <div className="flex items-center justify-between mb-4">
           <button
             onClick={() => navigate('/onboarding/living-situation')}
-            className="text-gray-600 hover:text-gray-900"
+            className="text-gray-600 hover:text-gray-900 font-medium"
           >
             ← Back
           </button>
           <span className="text-sm text-gray-500">Step 2 of 6</span>
         </div>
         
-        <h1 className="text-3xl font-bold text-gray-900 mb-2">
+        <h1 className="text-4xl font-bold text-gray-900 mb-3 tracking-tight">
           Where do you want to live?
         </h1>
-        <p className="text-gray-600">
+        <p className="text-gray-600 text-lg">
           Select your city and preferred neighborhoods
         </p>
       </div>

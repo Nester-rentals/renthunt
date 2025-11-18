@@ -1,7 +1,8 @@
-# Product Intent - RentHunt
+# Product Intent - Nester (formerly RentHunt)
 
-**Last Updated**: 2025-10-06  
-**Status**: EXPLORE phase complete, entering PLAN phase
+**Last Updated**: 2025-11-18  
+**Status**: Branding sprint initiated - Full rebrand to "Nester" with nester.rentals domain  
+**Previous Status**: EXPLORE phase complete, entering PLAN phase
 
 ---
 
@@ -20,7 +21,13 @@ For renters seeking roommates, the problem compounds: finding both a compatible 
 
 ## Vision Statement
 
-**RentHunt transforms long-term apartment search into an intelligent, transparent, and delightful experience that matches people with their ideal homes AND ideal roommates through preference-based algorithms and end-to-end service.**
+**Nester transforms long-term apartment search into an intelligent, transparent, and delightful experience that matches people with their ideal homes AND ideal roommates through preference-based algorithms and end-to-end service.**
+
+**Brand Evolution Note**: Rebranding from "RentHunt" to "Nester" reflects:
+- Stronger emotional resonance (nesting = homemaking, belonging, safety)
+- Domain strategy: nester.rentals (industry-specific TLD for SEO and trust)
+- Differentiation from existing "RentHunt" working name
+- Alignment with "Find Your People" positioning vs transactional "hunt" metaphor
 
 We envision a world where:
 - Renters find apartments that truly match their needs in hours, not weeks
@@ -30,7 +37,7 @@ We envision a world where:
 
 ---
 
-## What Makes RentHunt Unique
+## What Makes Nester Unique
 
 ### Hybrid Model: "OKCupid + Airbnb for Rentals"
 
@@ -68,7 +75,7 @@ Unlike competitors who treat roommate finding as afterthought:
 
 ### Full-Service Model
 
-RentHunt doesn't just list apartments—company handles:
+Nester doesn't just list apartments—company handles:
 - ✅ Listing management (landlords hand off to us)
 - ✅ Viewing coordination (company reps show properties)
 - ✅ Contract signing (platform-mediated)
