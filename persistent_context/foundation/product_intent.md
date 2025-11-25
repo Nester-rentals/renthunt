@@ -1,8 +1,10 @@
 # Product Intent - Nester (formerly RentHunt)
 
-**Last Updated**: 2025-11-18  
-**Status**: Branding sprint initiated - Full rebrand to "Nester" with nester.rentals domain  
-**Previous Status**: EXPLORE phase complete, entering PLAN phase
+**Last Updated**: 2025-11-25  
+**Status**: Strategic branding complete - Ready for visual identity implementation  
+**Branding Phase**: Blocks 4-8 complete (Positioning, Pillars, Voice, Tagline, Competitive)  
+**Next Phase**: Visual & graphic design deep dive  
+**Domain**: nester.rentals
 
 ---
 
@@ -34,6 +36,35 @@ We envision a world where:
 - Roommate compatibility is scored algorithmically, reducing bad living situations
 - All parties (landlords, renters, roommates) are held accountable through transparent feedback
 - The rental process from discovery to signing to ongoing tenancy is seamlessly managed
+
+---
+
+## Brand Positioning (Established Nov 2025)
+
+### **Tagline**
+**"למצוא דירה ולעשות ממנה בית"**  
+*Find an apartment and make it a home*
+
+### **Core Positioning**
+Nester is a **trust infrastructure platform** that reforms Israel's broken rental market by building a new layer of **fairness, transparency, and full-service support** that protects renters from exploitation while serving all parties ethically.
+
+### **Message Pillars**
+1. **הגינות (Fairness)**: Reform broken market through fair pricing, quality, and treatment
+2. **שקיפות (Transparency)**: Prove fairness through complete visibility and honest disclosure
+3. **שקט נפשי (Peace of Mind)**: Deliver stress-free outcomes through full-service support
+
+**Strategic Insight**: Trust emerges as the natural outcome of these three pillars working together—we demonstrate trust through actions, not claims.
+
+### **Voice Architecture**
+**Direct → Transparent → Caring** (behavioral sequence)
+- **Direct**: Speak plainly, no evasive language (enables transparency)
+- **Transparent**: Show everything, explain decisions, admit limitations (proves claims)
+- **Caring**: Take responsibility for outcomes of direct truths (demonstrates compassion)
+
+### **Competitive Strategy**
+Values-based self-expression: State OUR preferences/beliefs that implicitly contrast with broken market, without directly attacking competitors.
+
+**Full Documentation**: `/persistent_context/branding/branding_session_synthesis.md`
 
 ---
 
