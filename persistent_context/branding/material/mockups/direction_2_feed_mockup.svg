@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 812" fill="none">
+  <!-- Direction 2: Warm Organic - Feed Screen -->
+  
+  <defs>
+    <clipPath id="screenClip2">
+      <rect x="0" y="0" width="375" height="812" rx="40"/>
+    </clipPath>
+    <linearGradient id="photoGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#D1FAE5"/>
+      <stop offset="100%" style="stop-color:#A9E9F4"/>
+    </linearGradient>
+    <linearGradient id="cardGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#A9E9F4;stop-opacity:0.1"/>
+      <stop offset="100%" style="stop-color:#BEEDC6;stop-opacity:0.05"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Phone Frame - Nester Ice White -->
+  <rect width="375" height="812" rx="40" fill="#F8FEFF" clip-path="url(#screenClip2)"/>
+  
+  <!-- Status Bar -->
+  <rect y="0" width="375" height="44" fill="#FFFFFF"/>
+  <text x="187" y="28" font-family="system-ui" font-size="14" font-weight="600" fill="#000" text-anchor="middle">9:41</text>
+  <rect x="290" y="18" width="25" height="11" rx="3" stroke="#000" stroke-width="1" fill="none"/>
+  <rect x="292" y="20" width="18" height="7" rx="1" fill="#000"/>
+  
+  <!-- Header - with subtle warmth -->
+  <rect y="44" width="375" height="56" fill="#FFFFFF"/>
+  <line x1="0" y1="100" x2="375" y2="100" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="20" y="78" font-family="system-ui" font-size="20" font-weight="700" fill="#0891B2">Discover</text>
+  <text x="355" y="78" font-family="system-ui" font-size="14" fill="#6B7280" text-anchor="end">1 of 3</text>
+  
+  <!-- Main Card -->
+  <g transform="translate(16, 116)">
+    <!-- Card Shadow - softer, warmer -->
+    <rect x="2" y="6" width="343" height="540" rx="20" fill="#A9E9F4" fill-opacity="0.15"/>
+    <!-- Card Background with subtle gradient -->
+    <rect width="343" height="540" rx="20" fill="#FFFFFF"/>
+    <rect width="343" height="540" rx="20" fill="url(#cardGlow)"/>
+    
+    <!-- Photo Area -->
+    <rect y="0" width="343" height="340" rx="20 20 0 0" fill="url(#photoGrad2)"/>
+    <text x="171" y="160" font-family="system-ui" font-size="12" fill="#0891B2" text-anchor="middle">hero_apt_1_baseline_staged.png</text>
+    <text x="171" y="180" font-family="system-ui" font-size="11" fill="#0891B2" text-anchor="middle">32 sqm Tel Aviv Studio</text>
+    
+    <!-- Match Badge - Warm Organic style -->
+    <rect x="231" y="16" width="96" height="32" rx="16" fill="#10B981"/>
+    <!-- Star icon - 2px organic -->
+    <g transform="translate(245, 24)">
+      <path d="M6 0L8 4.5L13 5L9.5 8.5L10 13L6 11L2 13L2.5 8.5L-1 5L4 4.5L6 0Z" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <!-- Warm shine accent -->
+      <path d="M3 3.5C4 2 5 1.5 6 2" stroke="#BEEDC6" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+    <text x="265" y="37" font-family="system-ui" font-size="13" font-weight="600" fill="#FFFFFF">95% Match</text>
+    
+    <!-- Save Button - Warm Organic -->
+    <circle cx="32" cy="32" r="20" fill="#FFFFFF" fill-opacity="0.95"/>
+    <g transform="translate(21, 21)">
+      <path d="M11 2L13.5 7L19 7.5L15 11.5L16 17L11 14.5L6 17L7 11.5L3 7.5L8.5 7L11 2Z" stroke="#0891B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <!-- Shine accent -->
+      <path d="M8 5C9 3.5 10.5 3 11 4" stroke="#A9E9F4" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+    
+    <!-- Info Section -->
+    <g transform="translate(20, 356)">
+      <text x="0" y="24" font-family="system-ui" font-size="18" font-weight="700" fill="#111827">סטודיו בפלורנטין</text>
+      <text x="0" y="44" font-family="system-ui" font-size="14" fill="#6B7280">Young Professional Starter</text>
+      
+      <!-- Location with warm organic icon -->
+      <g transform="translate(0, 60)">
+        <path d="M9 18C9 18 16 12 16 7C16 3.1 12.9 0 9 0C5.1 0 2 3.1 2 7C2 12 9 18 9 18Z" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="9" cy="7" r="3" stroke="#10B981" stroke-width="2" fill="none"/>
+        <circle cx="9" cy="7" r="1" fill="#BEEDC6"/>
+        <text x="24" y="12" font-family="system-ui" font-size="13" fill="#6B7280">Florentin, Tel Aviv</text>
+      </g>
+      
+      <!-- Details Row with warm organic icons -->
+      <g transform="translate(0, 92)">
+        <!-- Bed - organic curves -->
+        <rect x="1" y="5" width="14" height="9" rx="2" stroke="#0891B2" stroke-width="2" fill="none"/>
+        <path d="M1 9C1 9 4 7 8 7C12 7 15 9 15 9" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/>
+        <text x="22" y="12" font-family="system-ui" font-size="12" font-weight="500" fill="#374151">Studio</text>
+        
+        <!-- Bath - organic -->
+        <g transform="translate(82, 0)">
+          <rect x="1" y="3" width="14" height="11" rx="2" stroke="#0891B2" stroke-width="2" fill="none"/>
+          <path d="M-1 8H17" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="8" cy="11" r="1" fill="#A9E9F4"/>
+          <text x="22" y="12" font-family="system-ui" font-size="12" font-weight="500" fill="#374151">1 bath</text>
+        </g>
+        
+        <!-- Size - organic -->
+        <g transform="translate(164, 0)">
+          <rect x="1" y="1" width="14" height="14" rx="3" stroke="#0891B2" stroke-width="2" fill="none"/>
+          <text x="22" y="12" font-family="system-ui" font-size="12" font-weight="500" fill="#374151">32 sqm</text>
+        </g>
+      </g>
+      
+      <!-- Price with Nester accent -->
+      <g transform="translate(0, 134)">
+        <text x="0" y="0" font-family="system-ui" font-size="24" font-weight="700" fill="#0891B2">₪4,200</text>
+        <text x="0" y="18" font-family="system-ui" font-size="11" fill="#9CA3AF">per month</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Action Buttons - Warm Organic -->
+  <rect y="680" width="375" height="132" fill="#FFFFFF"/>
+  <line x1="0" y1="680" x2="375" y2="680" stroke="#E5E7EB" stroke-width="1"/>
+  
+  <g transform="translate(187, 730)">
+    <!-- Pass Button - warm styling -->
+    <g transform="translate(-100, 0)">
+      <circle r="34" fill="#FFFFFF" stroke="#EF4444" stroke-width="2"/>
+      <path d="M-11 -11L11 11M11 -11L-11 11" stroke="#EF4444" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    
+    <!-- Super Like Button -->
+    <circle r="28" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"/>
+    <path d="M0 -9L3 -2.5L10 -2L5 3L6 10L0 7L-6 10L-5 3L-10 -2L-3 -2.5L0 -9Z" stroke="#0891B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M-3 -4C-2 -6 0 -7 1 -5" stroke="#A9E9F4" stroke-width="1.5" stroke-linecap="round"/>
+    
+    <!-- Like Button - with pink heart accent -->
+    <g transform="translate(100, 0)">
+      <circle r="34" fill="#FFFFFF" stroke="#EC4899" stroke-width="2"/>
+      <path d="M0 13L-10 4C-13 1 -13 -5 -10 -8C-7 -11 -1 -11 0 -6C1 -11 7 -11 10 -8C13 -5 13 1 10 4L0 13Z" stroke="#EC4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M-5 -3C-4 -5 -2 -6 0 -4" stroke="#FED1F0" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+  </g>
+  
+  <!-- Bottom Safe Area -->
+  <rect y="778" width="375" height="34" fill="#FFFFFF"/>
+  
+  <!-- Direction Label -->
+  <rect x="110" y="770" width="155" height="24" rx="12" fill="#0891B2"/>
+  <text x="187" y="786" font-family="system-ui" font-size="11" fill="#FFFFFF" text-anchor="middle">Direction 2: Warm Organic</text>
+</svg>

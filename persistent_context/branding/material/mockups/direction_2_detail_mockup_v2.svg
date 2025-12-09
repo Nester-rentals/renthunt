@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 812" fill="none">
+  <!-- Direction 2 v3: Warm Systematic - Detail Screen -->
+  <!-- ACTUALLY VISIBLE layered system -->
+  
+  <defs>
+    <clipPath id="detailClip2v3">
+      <rect x="0" y="0" width="375" height="812" rx="40"/>
+    </clipPath>
+    <!-- VISIBLE geometric grid -->
+    <pattern id="gridPattern2" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="2" fill="#A9E9F4" opacity="0.5"/>
+      <rect x="0" y="11" width="24" height="2" fill="#BEEDC6" opacity="0.12"/>
+      <rect x="11" y="0" width="2" height="24" fill="#BEEDC6" opacity="0.12"/>
+    </pattern>
+    <linearGradient id="detailPhoto2v3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8E5E0"/>
+      <stop offset="100%" style="stop-color:#D8D5D0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Phone Frame with visible grid -->
+  <rect width="375" height="812" rx="40" fill="#F8FEFF" clip-path="url(#detailClip2v3)"/>
+  <rect width="375" height="812" rx="40" fill="url(#gridPattern2)" clip-path="url(#detailClip2v3)"/>
+  
+  <!-- Hero Photo -->
+  <rect y="0" width="375" height="280" fill="url(#detailPhoto2v3)"/>
+  <text x="187" y="130" font-family="system-ui" font-size="12" fill="#888" text-anchor="middle">hero_apt_1_baseline_staged.png</text>
+  <text x="187" y="150" font-family="system-ui" font-size="11" fill="#999" text-anchor="middle">Lifestyle-documentary hybrid</text>
+  
+  <!-- VISIBLE illustration overlay on photo - gallery badge -->
+  <g transform="translate(275, 200)">
+    <rect x="0" y="0" width="80" height="60" rx="12" fill="#FFFFFF"/>
+    <rect x="6" y="6" width="32" height="48" rx="8" fill="#BEEDC6"/>
+    <rect x="10" y="10" width="24" height="40" rx="6" fill="#0891B2"/>
+    <!-- Camera/gallery icon -->
+    <rect x="14" y="18" width="16" height="12" rx="3" fill="#FFFFFF"/>
+    <circle cx="22" cy="24" r="4" fill="#0891B2"/>
+    <rect x="14" y="34" width="16" height="12" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    <text x="48" y="30" font-family="system-ui" font-size="16" font-weight="700" fill="#0891B2">5</text>
+    <text x="48" y="46" font-family="system-ui" font-size="10" fill="#6B7280">photos</text>
+  </g>
+  
+  <!-- Back Button with geometric backdrop -->
+  <g transform="translate(36, 60)">
+    <rect x="-24" y="-24" width="48" height="48" rx="12" fill="#FFFFFF"/>
+    <rect x="-20" y="-20" width="40" height="40" rx="10" fill="#A9E9F4" opacity="0.4"/>
+    <path d="M8 0L-8 0M-8 0L-2 -6M-8 0L-2 6" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  
+  <!-- Share Button with geometric backdrop -->
+  <g transform="translate(339, 60)">
+    <rect x="-24" y="-24" width="48" height="48" rx="12" fill="#FFFFFF"/>
+    <rect x="-20" y="-20" width="40" height="40" rx="10" fill="#BEEDC6" opacity="0.4"/>
+    <path d="M0 -10V6M0 -8L-6 -2M0 -8L6 -2" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-8 10H8" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Save Button with dual-tone -->
+  <g transform="translate(295, 60)">
+    <rect x="-24" y="-24" width="48" height="48" rx="12" fill="#FFFFFF"/>
+    <rect x="-20" y="-20" width="40" height="40" rx="10" fill="#FED1F0" opacity="0.4"/>
+    <path d="M0 -12L4 -4H12L6 1L8 10L0 5L-8 10L-6 1L-12 -4H-4L0 -12Z" fill="#FED1F0"/>
+    <path d="M0 -12L4 -4H12L6 1L8 10L0 5L-8 10L-6 1L-12 -4H-4L0 -12Z" stroke="#EC4899" stroke-width="2.5" fill="none"/>
+  </g>
+  
+  <!-- Photo Indicators - geometric rectangles -->
+  <g transform="translate(127, 252)">
+    <rect x="0" y="0" width="28" height="12" rx="4" fill="#FFFFFF"/>
+    <rect x="36" y="2" width="16" height="8" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    <rect x="60" y="2" width="16" height="8" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    <rect x="84" y="2" width="16" height="8" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    <rect x="108" y="2" width="16" height="8" rx="3" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  
+  <!-- Content Area -->
+  <rect y="280" width="375" height="532" fill="#FFFFFF"/>
+  <rect y="280" width="375" height="532" fill="url(#gridPattern2)" opacity="0.6"/>
+  
+  <!-- Title Section -->
+  <g transform="translate(20, 300)">
+    <text x="0" y="0" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#111827">סטודיו בפלורנטין</text>
+    <text x="0" y="26" font-family="system-ui" font-size="14" fill="#6B7280">Young Professional Starter</text>
+    
+    <!-- Location with dual-tone VISIBLE icon -->
+    <g transform="translate(0, 44)">
+      <path d="M10 20C10 20 19 13 19 7C19 2 15 -2 10 -2C5 -2 1 2 1 7C1 13 10 20 10 20Z" fill="#BEEDC6"/>
+      <path d="M10 20C10 20 19 13 19 7C19 2 15 -2 10 -2C5 -2 1 2 1 7C1 13 10 20 10 20Z" stroke="#10B981" stroke-width="2.5" fill="none"/>
+      <circle cx="10" cy="7" r="4" fill="#FFFFFF"/>
+      <circle cx="10" cy="7" r="4" stroke="#10B981" stroke-width="2.5" fill="none"/>
+      <text x="28" y="12" font-family="system-ui" font-size="13" fill="#6B7280">Florentin, Tel Aviv</text>
+    </g>
+    
+    <!-- Price with VISIBLE geometric frame -->
+    <g transform="translate(0, 84)">
+      <rect x="-10" y="-12" width="160" height="56" rx="12" fill="#A9E9F4" opacity="0.3"/>
+      <rect x="-10" y="-12" width="160" height="56" rx="12" stroke="#A9E9F4" stroke-width="2" fill="none"/>
+      <text x="0" y="16" font-family="system-ui" font-size="32" font-weight="700" fill="#0891B2">₪4,200</text>
+      <text x="0" y="38" font-family="system-ui" font-size="12" fill="#6B7280">/month</text>
+    </g>
+  </g>
+  
+  <!-- Divider - geometric with visible dots -->
+  <g transform="translate(20, 415)">
+    <rect x="0" y="-1" width="335" height="2" fill="#A9E9F4" opacity="0.3"/>
+    <circle cx="0" cy="0" r="4" fill="#A9E9F4"/>
+    <circle cx="112" cy="0" r="3" fill="#BEEDC6"/>
+    <circle cx="224" cy="0" r="3" fill="#BEEDC6"/>
+    <circle cx="335" cy="0" r="4" fill="#A9E9F4"/>
+  </g>
+  
+  <!-- Details Grid with VISIBLE geometric boxes -->
+  <g transform="translate(20, 432)">
+    <text x="0" y="0" font-family="system-ui" font-size="14" font-weight="600" fill="#111827">Details</text>
+    
+    <g transform="translate(0, 20)">
+      <!-- Bedrooms - geometric box with dual-tone -->
+      <g>
+        <rect x="0" y="0" width="78" height="72" rx="12" fill="#A9E9F4" opacity="0.25"/>
+        <rect x="0" y="0" width="78" height="72" rx="12" stroke="#A9E9F4" stroke-width="2" fill="none"/>
+        <rect x="23" y="12" width="32" height="20" rx="4" fill="#A9E9F4"/>
+        <rect x="23" y="12" width="32" height="20" rx="4" stroke="#0891B2" stroke-width="2.5" fill="none"/>
+        <path d="M23 22H55" stroke="#0891B2" stroke-width="2.5"/>
+        <text x="39" y="56" font-family="system-ui" font-size="12" fill="#374151" text-anchor="middle">Studio</text>
+      </g>
+      
+      <!-- Bathrooms -->
+      <g transform="translate(88, 0)">
+        <rect x="0" y="0" width="78" height="72" rx="12" fill="#A9E9F4" opacity="0.25"/>
+        <rect x="0" y="0" width="78" height="72" rx="12" stroke="#A9E9F4" stroke-width="2" fill="none"/>
+        <rect x="23" y="10" width="32" height="24" rx="4" fill="#A9E9F4"/>
+        <rect x="23" y="10" width="32" height="24" rx="4" stroke="#0891B2" stroke-width="2.5" fill="none"/>
+        <path d="M17 20H61" stroke="#0891B2" stroke-width="2.5"/>
+        <text x="39" y="56" font-family="system-ui" font-size="12" fill="#374151" text-anchor="middle">1 Bath</text>
+      </g>
+      
+      <!-- Size - green variant -->
+      <g transform="translate(176, 0)">
+        <rect x="0" y="0" width="78" height="72" rx="12" fill="#BEEDC6" opacity="0.3"/>
+        <rect x="0" y="0" width="78" height="72" rx="12" stroke="#BEEDC6" stroke-width="2" fill="none"/>
+        <rect x="23" y="10" width="32" height="24" rx="4" fill="#BEEDC6"/>
+        <rect x="23" y="10" width="32" height="24" rx="4" stroke="#10B981" stroke-width="2.5" fill="none"/>
+        <text x="39" y="56" font-family="system-ui" font-size="12" fill="#374151" text-anchor="middle">32 sqm</text>
+      </g>
+      
+      <!-- Floor -->
+      <g transform="translate(264, 0)">
+        <rect x="0" y="0" width="71" height="72" rx="12" fill="#A9E9F4" opacity="0.25"/>
+        <rect x="0" y="0" width="71" height="72" rx="12" stroke="#A9E9F4" stroke-width="2" fill="none"/>
+        <path d="M22 12V36M22 36H48M32 22H48M22 12H48" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round"/>
+        <text x="35" y="56" font-family="system-ui" font-size="12" fill="#374151" text-anchor="middle">3rd</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Amenities with VISIBLE geometric tags -->
+  <g transform="translate(20, 542)">
+    <text x="0" y="0" font-family="system-ui" font-size="14" font-weight="600" fill="#111827">Amenities</text>
+    
+    <g transform="translate(0, 18)">
+      <rect x="0" y="0" width="76" height="38" rx="8" fill="#A9E9F4" opacity="0.3"/>
+      <rect x="0" y="0" width="76" height="38" rx="8" stroke="#A9E9F4" stroke-width="1.5" fill="none"/>
+      <text x="38" y="25" font-family="system-ui" font-size="13" font-weight="500" fill="#0891B2" text-anchor="middle">Balcony</text>
+      
+      <rect x="86" y="0" width="52" height="38" rx="8" fill="#BEEDC6" opacity="0.3"/>
+      <rect x="86" y="0" width="52" height="38" rx="8" stroke="#BEEDC6" stroke-width="1.5" fill="none"/>
+      <text x="112" y="25" font-family="system-ui" font-size="13" font-weight="500" fill="#10B981" text-anchor="middle">A/C</text>
+      
+      <rect x="148" y="0" width="86" height="38" rx="8" fill="#A9E9F4" opacity="0.3"/>
+      <rect x="148" y="0" width="86" height="38" rx="8" stroke="#A9E9F4" stroke-width="1.5" fill="none"/>
+      <text x="191" y="25" font-family="system-ui" font-size="13" font-weight="500" fill="#0891B2" text-anchor="middle">Furnished</text>
+      
+      <rect x="244" y="0" width="56" height="38" rx="8" fill="#FED1F0" opacity="0.4"/>
+      <rect x="244" y="0" width="56" height="38" rx="8" stroke="#FED1F0" stroke-width="1.5" fill="none"/>
+      <text x="272" y="25" font-family="system-ui" font-size="13" font-weight="500" fill="#EC4899" text-anchor="middle">Pets</text>
+    </g>
+  </g>
+  
+  <!-- Description with illustration element -->
+  <g transform="translate(20, 618)">
+    <text x="0" y="0" font-family="system-ui" font-size="14" font-weight="600" fill="#111827">About this place</text>
+    <!-- Illustration badge -->
+    <g transform="translate(280, -16)">
+      <rect x="0" y="0" width="52" height="28" rx="8" fill="#BEEDC6"/>
+      <rect x="4" y="4" width="20" height="20" rx="4" fill="#0891B2"/>
+      <text x="30" y="18" font-family="system-ui" font-size="10" fill="#0891B2">+</text>
+    </g>
+    <text x="0" y="24" font-family="system-ui" font-size="13" fill="#6B7280">Charming studio in the heart of Florentin,</text>
+    <text x="0" y="42" font-family="system-ui" font-size="13" fill="#6B7280">perfect for young professionals. Natural light,</text>
+    <text x="0" y="60" font-family="system-ui" font-size="13" fill="#6B7280">original terrazzo floors, small mirpeset.</text>
+  </g>
+  
+  <!-- Bottom CTA with geometric elements -->
+  <rect y="700" width="375" height="112" fill="#FFFFFF"/>
+  <rect y="700" width="375" height="112" fill="url(#gridPattern2)" opacity="0.4"/>
+  <line x1="0" y1="700" x2="375" y2="700" stroke="#E5E7EB" stroke-width="1"/>
+  
+  <g transform="translate(20, 718)">
+    <rect x="0" y="0" width="160" height="56" rx="12" fill="#A9E9F4" opacity="0.2"/>
+    <rect x="0" y="0" width="160" height="56" rx="12" stroke="#0891B2" stroke-width="2" fill="none"/>
+    <!-- Message icon dual-tone -->
+    <g transform="translate(36, 14)">
+      <rect x="0" y="0" width="28" height="20" rx="5" fill="#A9E9F4"/>
+      <rect x="0" y="0" width="28" height="20" rx="5" stroke="#0891B2" stroke-width="2.5" fill="none"/>
+      <path d="M0 5L14 13L28 5" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <text x="100" y="35" font-family="system-ui" font-size="14" font-weight="600" fill="#0891B2">Message</text>
+  </g>
+  
+  <g transform="translate(195, 718)">
+    <rect x="0" y="0" width="160" height="56" rx="12" fill="#0891B2"/>
+    <rect x="4" y="4" width="152" height="48" rx="10" fill="#BEEDC6" opacity="0.15"/>
+    <text x="80" y="35" font-family="system-ui" font-size="14" font-weight="600" fill="#FFFFFF" text-anchor="middle">Schedule Visit</text>
+  </g>
+  
+  <!-- Direction Label -->
+  <rect x="90" y="770" width="195" height="24" rx="6" fill="#0891B2"/>
+  <text x="187" y="786" font-family="system-ui" font-size="10" fill="#FFFFFF" text-anchor="middle">Direction 2 v3: Warm Systematic</text>
+</svg>

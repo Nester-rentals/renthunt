@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 812" fill="none">
+  <!-- Direction 1: Functional Minimalist - Apartment Detail Screen -->
+  
+  <defs>
+    <clipPath id="detailClip1">
+      <rect x="0" y="0" width="375" height="812" rx="40"/>
+    </clipPath>
+    <linearGradient id="detailPhoto1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E5E7EB"/>
+      <stop offset="100%" style="stop-color:#D1D5DB"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Phone Frame -->
+  <rect width="375" height="812" rx="40" fill="#FAFBFC" clip-path="url(#detailClip1)"/>
+  
+  <!-- Hero Photo Area -->
+  <rect y="0" width="375" height="280" fill="url(#detailPhoto1)"/>
+  <text x="187" y="130" font-family="system-ui" font-size="12" fill="#9CA3AF" text-anchor="middle">hero_apt_1_baseline_staged.png</text>
+  <text x="187" y="150" font-family="system-ui" font-size="11" fill="#9CA3AF" text-anchor="middle">Full apartment view</text>
+  
+  <!-- Back Button - Functional minimal -->
+  <circle cx="36" cy="60" r="18" fill="#FFFFFF" fill-opacity="0.9"/>
+  <path d="M40 60L32 60M32 60L36 56M32 60L36 64" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Share Button -->
+  <circle cx="339" cy="60" r="18" fill="#FFFFFF" fill-opacity="0.9"/>
+  <path d="M339 52V60M339 60L335 56M339 60L343 56" stroke="#374151" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" transform="rotate(90, 339, 56)"/>
+  <path d="M333 64H345" stroke="#374151" stroke-width="1.5" stroke-linecap="round"/>
+  
+  <!-- Photo Indicators -->
+  <g transform="translate(152, 256)">
+    <circle cx="0" cy="0" r="4" fill="#FFFFFF"/>
+    <circle cx="16" cy="0" r="3" fill="#FFFFFF" fill-opacity="0.5"/>
+    <circle cx="32" cy="0" r="3" fill="#FFFFFF" fill-opacity="0.5"/>
+    <circle cx="48" cy="0" r="3" fill="#FFFFFF" fill-opacity="0.5"/>
+    <circle cx="64" cy="0" r="3" fill="#FFFFFF" fill-opacity="0.5"/>
+  </g>
+  
+  <!-- Content Area -->
+  <rect y="280" width="375" height="532" fill="#FFFFFF"/>
+  
+  <!-- Title Section -->
+  <g transform="translate(20, 300)">
+    <text x="0" y="0" font-family="system-ui" font-size="22" font-weight="700" fill="#111827">סטודיו בפלורנטין</text>
+    <text x="0" y="24" font-family="system-ui" font-size="14" fill="#6B7280">Young Professional Starter</text>
+    
+    <!-- Location - minimal icon -->
+    <g transform="translate(0, 40)">
+      <path d="M8 14C8 14 13 10 13 6.5C13 3.5 10.8 1 8 1C5.2 1 3 3.5 3 6.5C3 10 8 14 8 14Z" stroke="#374151" stroke-width="1.5" fill="none"/>
+      <circle cx="8" cy="6.5" r="2" stroke="#374151" stroke-width="1.5" fill="none"/>
+      <text x="20" y="10" font-family="system-ui" font-size="13" fill="#6B7280">Florentin, Tel Aviv</text>
+    </g>
+    
+    <!-- Price -->
+    <g transform="translate(0, 80)">
+      <text x="0" y="0" font-family="system-ui" font-size="28" font-weight="700" fill="#111827">₪4,200</text>
+      <text x="95" y="0" font-family="system-ui" font-size="14" fill="#9CA3AF">/month</text>
+    </g>
+  </g>
+  
+  <!-- Divider -->
+  <line x1="20" y1="405" x2="355" y2="405" stroke="#E5E7EB" stroke-width="1"/>
+  
+  <!-- Details Grid - Functional minimal icons -->
+  <g transform="translate(20, 420)">
+    <text x="0" y="0" font-family="system-ui" font-size="14" font-weight="600" fill="#111827">Details</text>
+    
+    <g transform="translate(0, 24)">
+      <!-- Bedrooms -->
+      <g>
+        <rect x="0" y="0" width="80" height="60" rx="8" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1"/>
+        <rect x="28" y="20" width="24" height="14" rx="2" stroke="#374151" stroke-width="1.5" fill="none"/>
+        <path d="M28 26H52" stroke="#374151" stroke-width="1.5"/>
+        <text x="40" y="50" font-family="system-ui" font-size="11" fill="#6B7280" text-anchor="middle">Studio</text>
+      </g>
+      
+      <!-- Bathrooms -->
+      <g transform="translate(90, 0)">
+        <rect x="0" y="0" width="80" height="60" rx="8" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1"/>
+        <rect x="28" y="18" width="24" height="18" rx="2" stroke="#374151" stroke-width="1.5" fill="none"/>
+        <path d="M24 26H56" stroke="#374151" stroke-width="1.5"/>
+        <text x="40" y="50" font-family="system-ui" font-size="11" fill="#6B7280" text-anchor="middle">1 Bath</text>
+      </g>
+      
+      <!-- Size -->
+      <g transform="translate(180, 0)">
+        <rect x="0" y="0" width="80" height="60" rx="8" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1"/>
+        <rect x="28" y="18" width="24" height="18" stroke="#374151" stroke-width="1.5" fill="none"/>
+        <text x="40" y="50" font-family="system-ui" font-size="11" fill="#6B7280" text-anchor="middle">32 sqm</text>
+      </g>
+      
+      <!-- Floor -->
+      <g transform="translate(270, 0)">
+        <rect x="0" y="0" width="65" height="60" rx="8" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1"/>
+        <path d="M24 18V36M24 36H40M32 28H40M24 18H40" stroke="#374151" stroke-width="1.5" stroke-linecap="round"/>
+        <text x="32" y="50" font-family="system-ui" font-size="11" fill="#6B7280" text-anchor="middle">3rd Floor</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Amenities -->
+  <g transform="translate(20, 520)">
+    <text x="0" y="0" font-family="system-ui" font-size="14" font-weight="600" fill="#111827">Amenities</text>
+    
+    <g transform="translate(0, 20)">
+      <!-- Tags - minimal style -->
+      <rect x="0" y="0" width="65" height="28" rx="6" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1"/>
+      <text x="32" y="18" font-family="system-ui" font-size="11" fill="#374151" text-anchor="middle">Balcony</text>
+      
+      <rect x="75" y="0" width="55" height="28" rx="6" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1"/>
+      <text x="102" y="18" font-family="system-ui" font-size="11" fill="#374151" text-anchor="middle">A/C</text>
+      
+      <rect x="140" y="0" width="75" height="28" rx="6" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1"/>
+      <text x="177" y="18" font-family="system-ui" font-size="11" fill="#374151" text-anchor="middle">Furnished</text>
+      
+      <rect x="225" y="0" width="55" height="28" rx="6" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1"/>
+      <text x="252" y="18" font-family="system-ui" font-size="11" fill="#374151" text-anchor="middle">Pets</text>
+    </g>
+  </g>
+  
+  <!-- Description -->
+  <g transform="translate(20, 590)">
+    <text x="0" y="0" font-family="system-ui" font-size="14" font-weight="600" fill="#111827">About this place</text>
+    <text x="0" y="24" font-family="system-ui" font-size="13" fill="#6B7280">Charming studio in the heart of Florentin,</text>
+    <text x="0" y="42" font-family="system-ui" font-size="13" fill="#6B7280">perfect for young professionals. Natural light,</text>
+    <text x="0" y="60" font-family="system-ui" font-size="13" fill="#6B7280">original terrazzo floors, small mirpeset.</text>
+  </g>
+  
+  <!-- Bottom CTA - Functional minimal -->
+  <rect y="700" width="375" height="112" fill="#FFFFFF"/>
+  <line x1="0" y1="700" x2="375" y2="700" stroke="#E5E7EB" stroke-width="1"/>
+  
+  <g transform="translate(20, 720)">
+    <rect x="0" y="0" width="160" height="52" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+    <text x="80" y="31" font-family="system-ui" font-size="15" font-weight="600" fill="#374151" text-anchor="middle">Message</text>
+  </g>
+  
+  <g transform="translate(195, 720)">
+    <rect x="0" y="0" width="160" height="52" rx="12" fill="#111827"/>
+    <text x="80" y="31" font-family="system-ui" font-size="15" font-weight="600" fill="#FFFFFF" text-anchor="middle">Schedule Visit</text>
+  </g>
+  
+  <!-- Direction Label -->
+  <rect x="100" y="770" width="175" height="24" rx="12" fill="#374151"/>
+  <text x="187" y="786" font-family="system-ui" font-size="11" fill="#FFFFFF" text-anchor="middle">Direction 1: Functional Minimalist</text>
+</svg>

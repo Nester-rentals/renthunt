@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 812" fill="none">
+  <!-- Direction 1 REFINED: Authentic Human-Centered - Feed Screen -->
+  <!-- Philosophy: Restrained warmth through Nester palette, photography as hero, trust through restraint -->
+  
+  <defs>
+    <clipPath id="screenClip1r">
+      <rect x="0" y="0" width="375" height="812" rx="40"/>
+    </clipPath>
+    <!-- Photo gradient suggesting documentary warmth -->
+    <linearGradient id="photoGrad1r" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8E6E3"/>
+      <stop offset="50%" style="stop-color:#DDD9D4"/>
+      <stop offset="100%" style="stop-color:#D5D1CC"/>
+    </linearGradient>
+    <!-- Subtle cyan card shadow -->
+    <filter id="cardShadow1r" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#A9E9F4" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  
+  <!-- Phone Frame - Nester Ice White -->
+  <rect width="375" height="812" rx="40" fill="#F8FEFF" clip-path="url(#screenClip1r)"/>
+  
+  <!-- Status Bar -->
+  <rect y="0" width="375" height="44" fill="#FFFFFF"/>
+  <text x="187" y="28" font-family="system-ui" font-size="14" font-weight="600" fill="#000" text-anchor="middle">9:41</text>
+  <rect x="290" y="18" width="25" height="11" rx="3" stroke="#000" stroke-width="1" fill="none"/>
+  <rect x="292" y="20" width="18" height="7" rx="1" fill="#000"/>
+  
+  <!-- Header - Nester branded but restrained -->
+  <rect y="44" width="375" height="56" fill="#FFFFFF"/>
+  <line x1="0" y1="100" x2="375" y2="100" stroke="#E5E7EB" stroke-width="1"/>
+  <!-- Suez One style display header -->
+  <text x="20" y="78" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#0891B2">Discover</text>
+  <text x="355" y="78" font-family="system-ui" font-size="14" fill="#6B7280" text-anchor="end">1 of 3</text>
+  
+  <!-- Main Card -->
+  <g transform="translate(16, 116)">
+    <!-- Card with subtle cyan-tinted shadow -->
+    <rect width="343" height="540" rx="16" fill="#FFFFFF" filter="url(#cardShadow1r)"/>
+    
+    <!-- Photo Area - Documentary warmth placeholder -->
+    <rect y="0" width="343" height="340" rx="16 16 0 0" fill="url(#photoGrad1r)"/>
+    <!-- Documentary photo indicator -->
+    <text x="171" y="155" font-family="system-ui" font-size="12" fill="#8B8680" text-anchor="middle">hero_apt_1_baseline_staged.png</text>
+    <text x="171" y="175" font-family="system-ui" font-size="11" fill="#8B8680" text-anchor="middle">32 sqm Tel Aviv Studio • Florentin</text>
+    <!-- Authentic wear indicator -->
+    <text x="171" y="195" font-family="system-ui" font-size="10" fill="#A09A94" text-anchor="middle">Documentary authenticity • Natural light</text>
+    
+    <!-- Match Badge - Nester mint with subtle glow -->
+    <rect x="231" y="16" width="96" height="30" rx="15" fill="#10B981"/>
+    <rect x="232" y="17" width="94" height="28" rx="14" fill="#BEEDC6" fill-opacity="0.3"/>
+    <!-- Star icon - 2px organic stroke -->
+    <g transform="translate(245, 23)">
+      <path d="M7 1C7 1 8.5 5 9 5.5C9.5 6 13 6.5 13 6.5C13 6.5 10 9 9.5 9.5C9 10 10 14 10 14C10 14 7 12 7 12C7 12 4 14 4 14C4 14 5 10 4.5 9.5C4 9 1 6.5 1 6.5C1 6.5 4.5 6 5 5.5C5.5 5 7 1 7 1Z" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    <text x="265" y="36" font-family="system-ui" font-size="13" font-weight="600" fill="#FFFFFF">95% Match</text>
+    
+    <!-- Save Button - 2px stroke, cyan accent -->
+    <circle cx="32" cy="32" r="20" fill="#FFFFFF" fill-opacity="0.95"/>
+    <g transform="translate(21, 21)">
+      <path d="M11 2C11 2 13 6.5 13.5 7C14 7.5 18 8 18 8C18 8 14.5 11 14 11.5C13.5 12 14 17 14 17C14 17 11 14.5 11 14.5C11 14.5 8 17 8 17C8 17 8.5 12 8 11.5C7.5 11 4 8 4 8C4 8 8 7.5 8.5 7C9 6.5 11 2 11 2Z" stroke="#0891B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+    
+    <!-- Info Section -->
+    <g transform="translate(20, 356)">
+      <!-- Hebrew title - Suez One style -->
+      <text x="0" y="24" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#111827">סטודיו בפלורנטין</text>
+      <!-- Subtitle - Assistant style -->
+      <text x="0" y="46" font-family="system-ui" font-size="14" fill="#6B7280">Young Professional Starter</text>
+      
+      <!-- Location with 2px cyan organic icon -->
+      <g transform="translate(0, 62)">
+        <path d="M9 17C9 17 15 11.5 15 7C15 3.5 12.3 1 9 1C5.7 1 3 3.5 3 7C3 11.5 9 17 9 17Z" stroke="#0891B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="9" cy="7" r="2.5" stroke="#0891B2" stroke-width="2" fill="none"/>
+        <text x="22" y="12" font-family="system-ui" font-size="13" fill="#6B7280">Florentin, Tel Aviv</text>
+      </g>
+      
+      <!-- Details Row with 2px cyan icons -->
+      <g transform="translate(0, 92)">
+        <!-- Bed - organic 2px -->
+        <rect x="1" y="5" width="14" height="9" rx="2" stroke="#0891B2" stroke-width="2" fill="none"/>
+        <path d="M1 9C1 9 5 7 8 7C11 7 15 9 15 9" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/>
+        <text x="22" y="12" font-family="system-ui" font-size="12" font-weight="500" fill="#374151">Studio</text>
+        
+        <!-- Bath - organic 2px -->
+        <g transform="translate(82, 0)">
+          <rect x="1" y="3" width="14" height="12" rx="2" stroke="#0891B2" stroke-width="2" fill="none"/>
+          <path d="M-1 9H17" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/>
+          <text x="22" y="12" font-family="system-ui" font-size="12" font-weight="500" fill="#374151">1 bath</text>
+        </g>
+        
+        <!-- Size - organic 2px -->
+        <g transform="translate(164, 0)">
+          <rect x="1" y="1" width="14" height="14" rx="2" stroke="#0891B2" stroke-width="2" fill="none"/>
+          <text x="22" y="12" font-family="system-ui" font-size="12" font-weight="500" fill="#374151">32 sqm</text>
+        </g>
+      </g>
+      
+      <!-- Price - Nester cyan branded -->
+      <g transform="translate(0, 132)">
+        <text x="0" y="0" font-family="system-ui" font-size="26" font-weight="700" fill="#0891B2">₪4,200</text>
+        <text x="0" y="18" font-family="system-ui" font-size="11" fill="#9CA3AF">per month</text>
+      </g>
+    </g>
+  </g>
+  
+  <!-- Action Buttons - Refined with Nester palette -->
+  <rect y="680" width="375" height="132" fill="#FFFFFF"/>
+  <line x1="0" y1="680" x2="375" y2="680" stroke="#E5E7EB" stroke-width="1"/>
+  
+  <g transform="translate(187, 730)">
+    <!-- Pass Button - Red (standard semantic) -->
+    <g transform="translate(-100, 0)">
+      <circle r="34" fill="#FFFFFF" stroke="#EF4444" stroke-width="2"/>
+      <path d="M-11 -11L11 11M11 -11L-11 11" stroke="#EF4444" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    
+    <!-- Super Like Button - Nester Cyan -->
+    <circle r="28" fill="#FFFFFF" stroke="#0891B2" stroke-width="2"/>
+    <path d="M0 -9C0 -9 2.5 -3 3 -2.5C3.5 -2 9 -1.5 9 -1.5C9 -1.5 5 2 4.5 2.5C4 3 5 9 5 9C5 9 0 6 0 6C0 6 -5 9 -5 9C-5 9 -4 3 -4.5 2.5C-5 2 -9 -1.5 -9 -1.5C-9 -1.5 -3.5 -2 -3 -2.5C-2.5 -3 0 -9 0 -9Z" stroke="#0891B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    
+    <!-- Like Button - Nester Pink heart -->
+    <g transform="translate(100, 0)">
+      <circle r="34" fill="#FFFFFF" stroke="#EC4899" stroke-width="2"/>
+      <path d="M0 13C0 13 -11 4 -11 -3C-11 -8 -7 -11 -3 -11C0 -11 0 -7 0 -7C0 -7 0 -11 3 -11C7 -11 11 -8 11 -3C11 4 0 13 0 13Z" stroke="#EC4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+  </g>
+  
+  <!-- Bottom Safe Area -->
+  <rect y="778" width="375" height="34" fill="#FFFFFF"/>
+  
+  <!-- Direction Label -->
+  <rect x="85" y="770" width="205" height="24" rx="12" fill="#0891B2"/>
+  <text x="187" y="786" font-family="system-ui" font-size="10" fill="#FFFFFF" text-anchor="middle">Direction 1 v2: Authentic Human-Centered</text>
+</svg>
