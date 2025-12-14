@@ -1,9 +1,9 @@
 # Product Intent - Nester (formerly RentHunt)
 
-**Last Updated**: 2025-11-25  
-**Status**: Strategic branding complete - Ready for visual identity implementation  
-**Branding Phase**: Blocks 4-8 complete (Positioning, Pillars, Voice, Tagline, Competitive)  
-**Next Phase**: Visual & graphic design deep dive  
+**Last Updated**: 2025-12-14  
+**Status**: Investor deck narrative locked - Ready for implementation  
+**Branding Phase**: Blocks 4-9 complete + Deck Narrative (Hero, Problem, Solution, Vision LOCKED)  
+**Next Phase**: Deck narrative validation + remaining slides + implementation  
 **Domain**: nester.rentals
 
 ---
@@ -41,9 +41,11 @@ We envision a world where:
 
 ## Brand Positioning (Established Nov 2025)
 
-### **Tagline**
-**"למצוא דירה ולעשות ממנה בית"**  
-*Find an apartment and make it a home*
+### **Tagline** (Updated December 14, 2025)
+**"למצוא דירה, לעשות ממנה בית"**  
+*"Find an apartment, make it a Home."*
+
+Note: Comma added for rhythm in Hebrew; "Home" capitalized in English for emphasis.
 
 ### **Core Positioning**
 Nester is a **trust infrastructure platform** that reforms Israel's broken rental market by building a new layer of **fairness, transparency, and full-service support** that protects renters from exploitation while serving all parties ethically.

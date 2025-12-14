@@ -1,7 +1,7 @@
-**Session Start**: 2025-12-05 14:48 UTC+2  
-**Previous Session**: 2025-11-25 (Visual Identity + Photography Language)  
-**Current Mode**: CHECKPOINT → Preparing for Graphic Language Exploration
-**Latest Checkpoint**: CHK_2025_003
+**Session Start**: 2025-12-14 13:48 UTC+2  
+**Previous Session**: 2025-12-09 (Stakeholder Meeting - Deck Narrative Decisions)  
+**Current Mode**: CHECKPOINT → Deck Narrative Validation + Remaining Slides
+**Latest Checkpoint**: CHK_2025_004
 
 ---
 
@@ -13,11 +13,18 @@
 - ✅ **Block 4 - Positioning Statement**: Complete Hebrew + English brand positioning with interchangeable components
 - ✅ **Block 5 - Message Pillars**: Fairness, Transparency, Peace of Mind hierarchy with trust as emergent property
 - ✅ **Block 6 - Voice Architecture**: Direct → Transparent → Caring behavioral sequence with tone adjustments by audience
-- ✅ **Block 7 - Brand Tagline**: "למצוא דירה ולעשות ממנה בית" (Find apartment, make it home)
+- ✅ **Block 7 - Brand Tagline**: "למצוא דירה, לעשות ממנה בית" / "Find an apartment, make it a Home."
 - ✅ **Block 8 - Competitive Messaging**: Values-based self-expression framework with ethical boundaries
 - ✅ **Touchpoint Mapping**: Message pillar deployment across user journey
 - ✅ **Language Guidelines**: "We Love" / "We Avoid" lists with nuanced usage rules
 - ✅ **Strategic Documentation**: Complete synthesis document for implementation
+
+### Investor Deck Narrative (December 9-14, 2025):
+- ✅ **Hero Slide**: LOCKED - "למצוא דירה, לעשות ממנה בית" / "Find an apartment, make it a Home." (D3 warm)
+- ✅ **Problem Slide**: LOCKED - "Finding home shouldn't feel like this" (D3 emotional)
+- ✅ **Solution Slide**: LOCKED - "We Built What Should Have Existed" + "Meet Nester. We're on your side." (D1+D3 hybrid)
+- ✅ **Vision Slide**: LOCKED - "Rebuilding Rental Infrastructure for the Next Generation" (D2+D3 hybrid)
+- 🔄 **Remaining Slides**: Market, Competitors, Business Model, Traction, Projections, Why Now, The Ask (pending)
 
 ### Strategic Outputs:
 - **Brand Documents**: 9 comprehensive branding documents created
@@ -82,7 +89,7 @@
 
 **Current Phase**: Strategic branding complete - messaging architecture established, ready for visual identity implementation
 
-**Tagline**: "למצוא דירה ולעשות ממנה בית" (Find an apartment and make it a home)
+**Tagline**: "למצוא דירה, לעשות ממנה בית" / "Find an apartment, make it a Home."
 
 ---
 

@@ -1,8 +1,8 @@
-# Progress Tracker - RentHunt MVP
+# Progress Tracker - Nester (formerly RentHunt)
 
-**Last Updated**: 2025-10-15 15:44 UTC+3  
-**Current Phase**: IMPLEMENT - UI Development (COMPLETE) ✅  
-**Overall Status**: Full production-ready mobile interface delivered with 6-step onboarding, swipe cards, and all main screens functional
+**Last Updated**: 2025-12-14 14:05 UTC+2  
+**Current Phase**: BRANDING - Investor Deck Narrative (IN PROGRESS)  
+**Overall Status**: MVP UI complete, branding strategy complete, deck narrative 4/12 slides locked, validation pending
 
 ---
 
@@ -14,6 +14,47 @@
 | **PLAN** | ✅ COMPLETE | 2025-10-15 | 2025-10-15 | 100% |
 | **IMPLEMENT - State** | ✅ COMPLETE | 2025-10-15 | 2025-10-15 | 100% |
 | **IMPLEMENT - UI** | ✅ COMPLETE | 2025-10-15 | 2025-10-15 | 100% |
+| **BRANDING - Strategy** | ✅ COMPLETE | 2025-11-18 | 2025-11-25 | 100% |
+| **BRANDING - Visual Identity** | ✅ COMPLETE | 2025-11-25 | 2025-12-05 | 100% |
+| **BRANDING - Deck Narrative** | 🔄 IN PROGRESS | 2025-12-07 | — | 33% |
+
+---
+
+## BRANDING Phase - Investor Deck Narrative
+
+### ✅ Locked Slide Narratives (4/12)
+**Status**: PARTIALLY COMPLETE  
+**Last Updated**: 2025-12-14
+
+| Slide | Status | Direction |
+|-------|--------|-----------|
+| **Hero (0)** | ✅ LOCKED | D3 Warm — "למצוא דירה, לעשות ממנה בית" |
+| **Problem (1)** | ✅ LOCKED | D3 Emotional — "Finding Home Shouldn't Feel Like This" |
+| **Solution (2)** | ✅ LOCKED | D1+D3 Hybrid — "We Built What Should Have Existed" |
+| **Market (3)** | 🔄 PENDING | — |
+| **Competitors (4)** | 🔄 PENDING | — |
+| **Business Model (5)** | 🔄 PENDING | — |
+| **Traction (6)** | 🔄 PENDING | — |
+| **Projections (7)** | 🔄 PENDING | — |
+| **Why Now (8)** | 🔄 PENDING | — |
+| **The Ask (9)** | 🔄 PENDING | — |
+| **Vision (10)** | ✅ LOCKED | D2+D3 Hybrid — "Rebuilding Rental Infrastructure" |
+| **Sources (11)** | — | Reference only |
+
+**Direction Strategy Approved**:
+- Primary: D3 warmth + approachability
+- Data/Tables: D1 clean credibility
+- Platform/Roadmap: D2 systematic structure
+- Excluded: Mascots, anthropomorphized characters, over-the-top touchy-feely
+
+**Next Steps**:
+1. Factual validation of all market claims and sources
+2. Complete remaining slide narratives
+3. Implement locked narratives to deck HTML
+
+**Artifacts**: 
+- `/persistent_context/branding/LOCKED_deck_narrative_decisions.md`
+- `/persistent_context/checkpoints/checkpoint_CHK_2025_004.md`
 
 ---
 

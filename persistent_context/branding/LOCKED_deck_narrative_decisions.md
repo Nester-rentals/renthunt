@@ -1,16 +1,46 @@
 # Locked Deck Narrative Decisions
-**Approved**: December 9, 2025 (Stakeholder Meeting)  
+**Approved**: December 9-14, 2025 (Stakeholder Meeting)  
 **Status**: ✅ LOCKED — Ready for Implementation
 
 ---
 
 ## Decision Summary
 
-| Slide | Direction | Key Elements |
-|-------|-----------|--------------|
-| **Problem** | D3 (Emotional) | "Finding home shouldn't feel like this" |
-| **Solution** | D1+D3 Hybrid | Inevitability framing + advocacy voice |
-| **Vision** | D2+D3 Hybrid | Systematic platform + warm voice |
+| Slide | Direction | Key Elements | Status |
+|-------|-----------|--------------|--------|
+| **Hero** | D3 (Warm) | "למצוא דירה, לעשות ממנה בית" / "Find an apartment, make it a Home." | ✅ LOCKED |
+| **Problem** | D3 (Emotional) | "Finding home shouldn't feel like this" | ✅ LOCKED |
+| **Solution** | D1+D3 Hybrid | Inevitability framing + advocacy voice | ✅ LOCKED |
+| **Business Model** | D1+D3 Hybrid | "Landlords Pay. Renters Don't. Trust Is Free." | 🔄 DRAFT |
+| **Vision** | D2+D3 Hybrid | Systematic platform + warm voice | ✅ LOCKED |
+
+---
+
+## ✅ HERO SLIDE — LOCKED
+
+### Direction: D3 "Expressive Friendly" (warm, memorable)
+
+**Brand Name**: Nester
+
+**Tagline (Hebrew)**: 
+> *"למצוא דירה, לעשות ממנה בית"*
+
+**Tagline (English)**:
+> *"Find an apartment, make it a Home."*
+
+**Subtitle**: None (clean, tagline-only)
+
+**Badge**: Pre-Seed / MVP Development
+
+### Visual Language
+- Clean, warm presentation
+- Nester brand name prominent
+- Tagline as hero element
+- No subtitle clutter
+- Stage badge for investor context
+
+### Investor Takeaway
+*"Clear value proposition. They know exactly what they're building."*
 
 ---
 
@@ -131,6 +161,61 @@
 
 ### Investor Takeaway
 *"This could be a category-defining company with defensible moats, clear expansion path, and founders who actually care about the outcome."*
+
+---
+
+## 🔄 BUSINESS MODEL SLIDE — DRAFT (Pending Approval)
+
+### Direction: D1 Credibility + D3 Voice (Hybrid)
+
+**Headline**: "Landlords Pay. Renters Don't. Trust Is Free."
+
+**Framing**: Clean unit economics with human-centered reasoning  
+**Core Message**: A business model that aligns incentives—landlords invest in quality, renters get protection at zero cost
+
+### Narrative Structure
+
+**Opening**: 
+> *"We asked: who should pay for trust? Not the people who've been burned."*
+
+**Model Overview**:
+
+| Element | How It Works |
+|---------|--------------|
+| **Renters** | Free platform. Free escrow. Free protection. |
+| **Landlords** | Yearly subscription based on property tier |
+| **Escrow** | Nester holds deposits—free for both sides |
+| **Local Reps** | Salaried agents show apartments (only non-digital step) |
+
+**Why Landlords Pay**:
+> *"Landlords aren't the enemy—but they've benefited from an opaque system. Nester gives them something valuable: verified tenants, reduced vacancy, zero hassle. That's worth a subscription."*
+
+**Pricing Logic**:
+
+| Bracket | Segment | Annual Fee |
+|---------|---------|------------|
+| **Studential** | Student housing, shared | ₪[TBD] |
+| **Bachelor** | Solo professionals | ₪[TBD] |
+| **Family** | 3+ bedrooms | ₪[TBD] |
+| **High-End** | Luxury market | ₪[TBD] |
+
+> *Formula-based classification. Transparent. No surprises.*
+
+**The Channel Ownership Insight**:
+> *"We don't just list apartments. We own the entire relationship—communication, payments, verification. Once you're on Nester, there's no reason to leave."*
+
+**Close**: 
+> *"Zero friction for renters. Predictable revenue for us. Aligned incentives for everyone."*
+
+### Visual Language
+- D1 clean tables for pricing/model
+- D3 warmth in voice and color (soft backgrounds)
+- Simple flow diagram: Landlord → Nester → Renter
+- NO complex financial charts
+- Clear, confident, accessible
+
+### Investor Takeaway
+*"Clean unit economics. Landlord-pays model makes sense. The escrow + channel ownership creates real lock-in."*
 
 ---
 
