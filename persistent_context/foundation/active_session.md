@@ -1,7 +1,7 @@
-**Session Start**: 2025-12-14 13:48 UTC+2  
-**Previous Session**: 2025-12-09 (Stakeholder Meeting - Deck Narrative Decisions)  
-**Current Mode**: CHECKPOINT → Deck Narrative Validation + Remaining Slides
-**Latest Checkpoint**: CHK_2025_004
+**Session Start**: 2025-12-17 14:00 UTC+2  
+**Previous Session**: 2025-12-16 (Factual Validation + Memory Graph Creation)  
+**Current Mode**: IMPLEMENT → Investor Deck Narrative Finalization
+**Latest Checkpoint**: CHK_2025_006
 
 ---
 
@@ -19,12 +19,37 @@
 - ✅ **Language Guidelines**: "We Love" / "We Avoid" lists with nuanced usage rules
 - ✅ **Strategic Documentation**: Complete synthesis document for implementation
 
-### Investor Deck Narrative (December 9-14, 2025):
+### Investor Deck Narrative (December 9-17, 2025):
 - ✅ **Hero Slide**: LOCKED - "למצוא דירה, לעשות ממנה בית" / "Find an apartment, make it a Home." (D3 warm)
-- ✅ **Problem Slide**: LOCKED - "Finding home shouldn't feel like this" (D3 emotional)
-- ✅ **Solution Slide**: LOCKED - "We Built What Should Have Existed" + "Meet Nester. We're on your side." (D1+D3 hybrid)
+- ✅ **Problem Slide**: LOCKED - Maya persona introduction (D3 emotional) — **FACTUAL REFRAME COMPLETE**
+- ✅ **Solution Slide**: LOCKED - "We Built What Should Have Existed" (D1+D3 hybrid)
+- ✅ **Market Slide**: LOCKED - 830K households, ₪46B TAM, 400K transactions/year (D1+D3 hybrid)
+- ✅ **Competitors Slide**: LOCKED - "$1B Platform. 1.8 Stars." opportunity framing (D1)
+- ✅ **Business Model Slide**: LOCKED - "Pick Any Price. Everyone Wins." (D1+D3 hybrid)
+- ✅ **Why Now Slide**: LOCKED - "Two Years of Stagnation. A Generation Waking Up." (D2+D3 hybrid)
 - ✅ **Vision Slide**: LOCKED - "Rebuilding Rental Infrastructure for the Next Generation" (D2+D3 hybrid)
-- 🔄 **Remaining Slides**: Market, Competitors, Business Model, Traction, Projections, Why Now, The Ask (pending)
+- ⏳ **Traction Slide**: BLOCKED - Needs user input on MVP status, waitlist, LOIs
+- ⏳ **Projections Slide**: BLOCKED - Needs recalculation for subscription model
+- ⏳ **The Ask Slide**: BLOCKED - Needs user input on funding amount, use of funds
+
+### December 17, 2025 Session Accomplishments:
+- ✅ **Narrative Reconstruction**: Applied MCP tools (books, sequential thinking) to refine full deck narrative
+- ✅ **Book Foundations**: Synthesized Ariely (anchoring), Berger (practical value), Nahai (loss aversion), Brunson (epiphany bridge), Duarte (story pulse)
+- ✅ **Business Model Reframe**: "Pick Any Price" framework showing win-win at any pricing scenario (₪1.5K/₪3.5K/₪6K)
+- ✅ **"Technically illegal" callout**: Realtor fee framing locked
+- ✅ **Israeli Market Crisis Research**: Hebrew-source research on stagnation, myth-breaking, rental paradox
+- ✅ **Why Now Thesis**: "הנדל"ן בארץ תמיד רק עולה" myth cracking, generational shift emphasis
+- ✅ **Maya Persona Update**: Strategic characterization (thin redhead influencer for unnamed marketplace platform)
+- ✅ **Maya Payoff**: Option A (subtle) locked - "Even the people who sell the old system won't use it"
+- ✅ **Final Deck Files**: Output to `/decks/final-deck/` (6 slides + overview + persona)
+
+### Factual Validation Complete (December 16, 2025):
+- ✅ Verified data identified and mapped to slides
+- ✅ Unsourced claims dropped from deck factual basis
+- ✅ Memory graph entities created for all 11 slides
+- ✅ Business model updated: 2% commission → landlord yearly subscription
+- ⚠️ Problem Slide claims need reframing to verified data
+- ⚠️ Projections need recalculation for new subscription model
 
 ### Strategic Outputs:
 - **Brand Documents**: 9 comprehensive branding documents created
@@ -74,9 +99,25 @@
 - ⏳ Mood Board: Pending
 - ⏳ Accessibility Audit: Pending
 
-**Active Document**: `/persistent_context/checkpoints/checkpoint_CHK_2025_003.md`
+**Active Document**: `/persistent_context/checkpoints/checkpoint_CHK_2025_005.md`
 
-**Memory Graph**: 9 entities with 20+ observations (searchable via mcp4_search_entities)
+**Memory Graph**: 16+ entities with 25+ observations (searchable via mcp4_search_entities)
+
+### Memory Graph Slide Entities (Created Dec 16, 2025):
+| Entity UUID | Slide | Status |
+|-------------|-------|--------|
+| `nester-deck-narrative-hero-001` | Hero | LOCKED |
+| `nester-deck-narrative-problem-001` | Problem | LOCKED (needs factual update) |
+| `nester-deck-narrative-solution-001` | Solution | LOCKED (benchmarks only) |
+| `nester-deck-slide-market-001` | Market | PENDING (verified ready) |
+| `nester-deck-slide-competitors-001` | Competitors | PENDING (verified ready) |
+| `nester-deck-slide-business-model-001` | Business Model | DRAFT (verified ready) |
+| `nester-deck-slide-traction-001` | Traction | PENDING (needs user input) |
+| `nester-deck-slide-projections-001` | Projections | PENDING (needs recalc) |
+| `nester-deck-slide-why-now-001` | Why Now | PENDING (verified ready) |
+| `nester-deck-slide-the-ask-001` | The Ask | PENDING (needs user input) |
+| `nester-deck-narrative-vision-001` | Vision | LOCKED |
+| `nester-deck-direction-strategy-001` | Strategy | APPROVED |
 
 ---
 
@@ -212,26 +253,38 @@
 ## Upcoming Work
 
 ### Immediate (Next Session)
-**Visual & Graphic Design Deep Dive** (Block 9 Deep Session)
+**Narrative Reconstruction + Storytelling Refinement**
 
 **Objectives**:
-1. Define color palette (primary, secondary, accent)
-2. Select typography direction (headline + body fonts)
-3. Establish graphic styling (imagery, iconography, illustration style)
-4. Create mood board (3-5 inspiration examples)
-5. Produce design brief for visual implementation
+1. Reframe Problem Slide claims to verified data only
+2. Draft Market, Competitors, Why Now slide narratives using verified data
+3. Finalize Business Model subscription pricing (base_market_rate per bracket)
+4. Recalculate Projections for subscription model
+5. Gather Traction/The Ask inputs from stakeholder
 
-**Preparation**:
-- Review synthesis document (`/persistent_context/branding/branding_session_synthesis.md`)
-- Gather visual inspiration from competitors and aspirational brands
-- Consider color psychology and Israeli cultural associations
-- Define "premium but accessible" aesthetic boundaries
+**Verified Data Ready for Use**:
+| Category | Data Point | Source |
+|----------|------------|--------|
+| Israel Market | NIS 46B annual rental spend | YnetNews |
+| Israel Market | 830,000 rental households | BuyItInIsrael |
+| Roommate Market | $1.42B → $4.22B by 2033, 12.8% CAGR | Dataintelo/GrowthMarket |
+| Yad2 | 9.3M monthly visitors, 1.8★ Trustpilot, $950M-$1.2B valuation | SimilarWeb/Trustpilot/Globes |
+| PropTech | $2.06B Q1 2025 funding, Israel $1.7B market | CRETI/Ken Research |
+| US Market | 51.8% cost-burdened renters (22.6M households) | NLIHC |
+
+**Claims to Drop/Reframe**:
+- "2.1 million Israeli renters" → Use "830,000 rental households" or "Nearly a million households"
+- "78% need roommates" → No source, drop or find source
+- "40% scammed" → Reference unclear, need specific source
+- "847 families lost ₪15,000" → No source, drop
+- "11x engagement" → Tinder benchmark, qualify as industry reference
+- "40-60% conflict reduction" → General research, not Nester-specific
 
 **Key Questions to Answer**:
-1. Do we lean "cozy/nesting" or "smart/algorithmic" aesthetic?
-2. What colors communicate trust + belonging + fairness simultaneously?
-3. How do we look premium without looking expensive?
-4. How do we differentiate visually from Yad2 (utilitarian) and Madlan (corporate)?
+1. What base_market_rate per bracket for subscription model?
+2. What traction metrics can we claim (MVP, waitlist, LOIs)?
+3. What is The Ask amount and use of funds?
+4. How to reframe Problem Slide with verified stats only?
 
 ### Phase Completion Status
 - ✅ EXPLORE Phase: Complete (architectural foundation)

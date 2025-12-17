@@ -1,8 +1,8 @@
 # Progress Tracker - Nester (formerly RentHunt)
 
-**Last Updated**: 2025-12-14 14:05 UTC+2  
-**Current Phase**: BRANDING - Investor Deck Narrative (IN PROGRESS)  
-**Overall Status**: MVP UI complete, branding strategy complete, deck narrative 4/12 slides locked, validation pending
+**Last Updated**: 2025-12-16 09:30 UTC+2  
+**Current Phase**: BRANDING - Investor Deck Narrative (FACTUAL VALIDATION COMPLETE)  
+**Overall Status**: MVP UI complete, branding strategy complete, deck narrative 4/11 slides locked, 4/11 verified data ready, 3/11 need user input
 
 ---
 
@@ -16,30 +16,30 @@
 | **IMPLEMENT - UI** | ✅ COMPLETE | 2025-10-15 | 2025-10-15 | 100% |
 | **BRANDING - Strategy** | ✅ COMPLETE | 2025-11-18 | 2025-11-25 | 100% |
 | **BRANDING - Visual Identity** | ✅ COMPLETE | 2025-11-25 | 2025-12-05 | 100% |
-| **BRANDING - Deck Narrative** | 🔄 IN PROGRESS | 2025-12-07 | — | 33% |
+| **BRANDING - Deck Narrative** | 🔄 IN PROGRESS | 2025-12-07 | — | 55% |
+| **BRANDING - Factual Validation** | ✅ COMPLETE | 2025-12-16 | 2025-12-16 | 100% |
 
 ---
 
 ## BRANDING Phase - Investor Deck Narrative
 
-### ✅ Locked Slide Narratives (4/12)
-**Status**: PARTIALLY COMPLETE  
-**Last Updated**: 2025-12-14
+### ✅ Locked Slide Narratives (4/11)
+**Status**: FACTUAL VALIDATION COMPLETE  
+**Last Updated**: 2025-12-16
 
-| Slide | Status | Direction |
-|-------|--------|-----------|
-| **Hero (0)** | ✅ LOCKED | D3 Warm — "למצוא דירה, לעשות ממנה בית" |
-| **Problem (1)** | ✅ LOCKED | D3 Emotional — "Finding Home Shouldn't Feel Like This" |
-| **Solution (2)** | ✅ LOCKED | D1+D3 Hybrid — "We Built What Should Have Existed" |
-| **Market (3)** | 🔄 PENDING | — |
-| **Competitors (4)** | 🔄 PENDING | — |
-| **Business Model (5)** | 🔄 PENDING | — |
-| **Traction (6)** | 🔄 PENDING | — |
-| **Projections (7)** | 🔄 PENDING | — |
-| **Why Now (8)** | 🔄 PENDING | — |
-| **The Ask (9)** | 🔄 PENDING | — |
-| **Vision (10)** | ✅ LOCKED | D2+D3 Hybrid — "Rebuilding Rental Infrastructure" |
-| **Sources (11)** | — | Reference only |
+| Slide | Status | Direction | Factual Status |
+|-------|--------|-----------|----------------|
+| **Hero (0)** | ✅ LOCKED | D3 Warm | ✅ Complete |
+| **Problem (1)** | ✅ LOCKED | D3 Emotional | ⚠️ **NEEDS FACTUAL UPDATE** |
+| **Solution (2)** | ✅ LOCKED | D1+D3 Hybrid | ⚠️ Benchmarks only |
+| **Market (3)** | 🔄 PENDING | D1+D3 Hybrid | ✅ **VERIFIED READY** |
+| **Competitors (4)** | 🔄 PENDING | D1 | ✅ **VERIFIED READY** |
+| **Business Model (5)** | 📝 DRAFT | D1+D3 Hybrid | ✅ **VERIFIED READY** |
+| **Traction (6)** | 🔄 PENDING | D1 | ❌ Needs user input |
+| **Projections (7)** | 🔄 PENDING | D1 | ❌ Needs recalculation |
+| **Why Now (8)** | 🔄 PENDING | D2+D3 Hybrid | ✅ **VERIFIED READY** |
+| **The Ask (9)** | 🔄 PENDING | D1 | ❌ Needs user input |
+| **Vision (10)** | ✅ LOCKED | D2+D3 Hybrid | ✅ Complete |
 
 **Direction Strategy Approved**:
 - Primary: D3 warmth + approachability
@@ -48,13 +48,27 @@
 - Excluded: Mascots, anthropomorphized characters, over-the-top touchy-feely
 
 **Next Steps**:
-1. Factual validation of all market claims and sources
-2. Complete remaining slide narratives
-3. Implement locked narratives to deck HTML
+1. ~~Factual validation of all market claims and sources~~ ✅ COMPLETE
+2. Reframe Problem Slide claims to verified data
+3. Draft Market, Competitors, Why Now narratives (verified data ready)
+4. Finalize Business Model subscription pricing
+5. Recalculate Projections for subscription model
+6. Gather Traction/The Ask inputs
+7. Implement all narratives to deck HTML
+
+**Memory Graph Entities** (created 2025-12-16):
+- `nester-deck-slide-market-001` — Market slide with verified data
+- `nester-deck-slide-competitors-001` — Competitors slide with verified data
+- `nester-deck-slide-business-model-001` — Business Model draft
+- `nester-deck-slide-traction-001` — Traction (needs input)
+- `nester-deck-slide-projections-001` — Projections (needs recalc)
+- `nester-deck-slide-why-now-001` — Why Now with verified data
+- `nester-deck-slide-the-ask-001` — The Ask (needs input)
 
 **Artifacts**: 
 - `/persistent_context/branding/LOCKED_deck_narrative_decisions.md`
-- `/persistent_context/checkpoints/checkpoint_CHK_2025_004.md`
+- `/persistent_context/checkpoints/checkpoint_CHK_2025_005.md`
+- `/persistent_context/foundation/business_model.md`
 
 ---
 

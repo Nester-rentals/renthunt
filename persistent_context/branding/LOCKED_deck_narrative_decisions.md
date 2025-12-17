@@ -1,6 +1,7 @@
 # Locked Deck Narrative Decisions
 **Approved**: December 9-14, 2025 (Stakeholder Meeting)  
-**Status**: ✅ LOCKED — Ready for Implementation
+**Factual Validation**: December 16, 2025  
+**Status**: ✅ LOCKED — Factual Issues Identified, Narrative Reconstruction Pending
 
 ---
 
@@ -44,7 +45,7 @@
 
 ---
 
-## ✅ PROBLEM SLIDE — LOCKED
+## PROBLEM SLIDE — LOCKED (FACTUAL UPDATE REQUIRED)
 
 ### Direction: D3 "Expressive Friendly" (as-is)
 
@@ -53,21 +54,37 @@
 **Storytelling Mode**: Emotional journey  
 **Emotional Arc**: Empathetic recognition → shared frustration → hopeful possibility
 
-### Narrative Structure
+### FACTUAL VALIDATION ISSUES (Dec 16, 2025)
+
+| Original Claim | Issue | Recommendation |
+|----------------|-------|----------------|
+| "2.1 million Israeli renters" | DERIVED (830K households × ~2.5), not directly sourced | Reframe to "830,000 rental households" or "Nearly a million households" |
+| "78% need roommates" | NO SOURCE in research | Drop or find verifiable source |
+| "70% hate their platform" | Conflated with Yad2-specific 1.8★ rating | Reframe to Yad2-specific: "1.8-star rating on Trustpilot" |
+| "847 families lost ₪15,000" | NO SOURCE in research | Drop entirely |
+| "40% report being scammed" | Referenced but source unclear | Need specific citation or drop |
+
+### Narrative Structure (ORIGINAL — PENDING REFRAME)
 
 **Opening**: 
 > *"Anxious. Exhausted. Alone. This is how 2.1 million Israeli renters describe apartment hunting."*
+> **Needs reframe**: Use verified "830,000 rental households"
 
 **Build** — Statistics as emotional symptoms:
 - *"78% need roommates to afford rent—but finding compatible strangers takes 2-4 weeks of awkward Facebook messages"*
-- *"70% hate their rental platform—but there's no alternative"*
+  - **Needs source or drop**
+- *"70% hate their rental platform—but there’s no alternative"*
+  - **Reframe to**: Yad2 dominates with 9.3M monthly visitors despite 1.8★ Trustpilot rating
 - *"847 families lost an average of ₪15,000 to scams this year"*
+  - **Drop**: No source
 
 **Climax**: 
 > *"40% report being scammed. Not inconvenienced. Scammed. Betrayed. In their search for home."*
+> **Needs specific citation**
 
 **Close**: 
 > *"They built platforms for listings. Nobody built one for people."*
+> **Keep**: Strong positioning, no factual claim
 
 ### Visual Language
 - Illustrated characters experiencing pain points (worried expressions, confusion)
@@ -80,14 +97,21 @@
 
 ---
 
-## ✅ SOLUTION SLIDE — LOCKED
+## SOLUTION SLIDE — LOCKED (BENCHMARKS ONLY)
 
 ### Direction: D1 Inevitability + D3 Advocacy (Hybrid)
 
 **Headline**: "We Built What Should Have Existed"
 
 **Framing**: Inevitability + advocacy (not tool, not mascot—your advocate)  
-**Core Message**: Nester is the obvious response to a broken system, and we're on your side
+**Core Message**: Nester is the obvious response to a broken system, and we’re on your side
+
+### FACTUAL VALIDATION NOTES (Dec 16, 2025)
+
+| Claim | Status | Recommendation |
+|-------|--------|----------------|
+| "11x daily engagement" | Tinder industry benchmark, not rental-specific | Qualify as "Industry benchmarks suggest..." |
+| "40-60% conflict reduction" | General roommate matching research | Qualify as "Roommate matching research shows..." |
 
 ### Narrative Structure
 
@@ -95,18 +119,18 @@
 > *"Finally, someone who gets it."*
 
 **Positioning**: 
-> *"Meet Nester. We're on your side."*
+> *"Meet Nester. We’re on your side."*
 > 
-> Nester is your advocate in a hostile market. We didn't build a better listing site—we built what should have existed from the start: trust infrastructure.
+> Nester is your advocate in a hostile market. We didn’t build a better listing site—we built what should have existed from the start: trust infrastructure.
 
-**Feature Table**:
+**Feature Table** (with factual annotations):
 
-| Broken Element | Nester Response | What You Get |
-|---------------|-----------------|--------------|
-| Users hate browsing listings | **Swipe-based discovery** | 11x daily engagement vs. traditional platforms |
-| Roommate search is fragmented | **AI compatibility matching** | Reduces conflicts 40-60%, replaces 2-4 weeks with instant matches |
-| Market is opaque | **Dual ranking system** | Personal fit + fairness score, transparency as default |
-| Scams are epidemic | **Verification layer** | ID verification, background checks, trust signals |
+| Broken Element | Nester Response | What You Get | Factual Status |
+|---------------|-----------------|--------------|----------------|
+| Users hate browsing listings | **Swipe-based discovery** | 11x daily engagement vs. traditional platforms | Tinder benchmark |
+| Roommate search is fragmented | **AI compatibility matching** | Reduces conflicts 40-60%, replaces 2-4 weeks with instant matches | General research |
+| Market is opaque | **Dual ranking system** | Personal fit + fairness score, transparency as default | Feature claim |
+| Scams are epidemic | **Verification layer** | ID verification, background checks, trust signals | Feature claim |
 
 **Close**: 
 > *"Every feature exists because the system failed. We're not disrupting—we're repairing."*
@@ -239,4 +263,23 @@
 
 ---
 
-*Locked: December 9, 2025*
+## Memory Graph Entity References
+
+**Slide Entities** (query via `mcp4_search_entities`):
+- `nester-deck-narrative-hero-001` — Hero Slide
+- `nester-deck-narrative-problem-001` — Problem Slide (has factual validation observation)
+- `nester-deck-narrative-solution-001` — Solution Slide (has benchmark observation)
+- `nester-deck-slide-market-001` — Market Slide (verified data ready)
+- `nester-deck-slide-competitors-001` — Competitors Slide (verified data ready)
+- `nester-deck-slide-business-model-001` — Business Model Slide (draft)
+- `nester-deck-slide-traction-001` — Traction Slide (needs user input)
+- `nester-deck-slide-projections-001` — Projections Slide (needs recalculation)
+- `nester-deck-slide-why-now-001` — Why Now Slide (verified data ready)
+- `nester-deck-slide-the-ask-001` — The Ask Slide (needs user input)
+- `nester-deck-narrative-vision-001` — Vision Slide
+- `nester-deck-direction-strategy-001` — Direction Strategy
+
+---
+
+*Locked: December 9, 2025*  
+*Factual Validation: December 16, 2025*
