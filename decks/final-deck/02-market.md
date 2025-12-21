@@ -54,7 +54,7 @@
 │                                                                         │
 │  [OPPORTUNITY FRAME]                                                   │
 │                                                                         │
-│  "400,000 transactions a year. ₪30,000+ extracted each time.          │
+│  "400,000 transactions a year. ~₪12,000+ extracted each time.          │
 │   That's ₪12B in friction. We're here for a fraction of it."          │
 │                                                                         │
 └─────────────────────────────────────────────────────────────────────────┘

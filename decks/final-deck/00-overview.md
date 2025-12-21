@@ -97,9 +97,31 @@ Thin, red-haired, 27-year-old influencer who presents commercials for a *certain
 
 ---
 
-## Next Steps
+## Next Steps — Branched Sessions
 
-1. User input needed for: Traction, Projections, The Ask
-2. Final visual design implementation
-3. Speaker notes refinement
-4. Pitch rehearsal and timing
+### Session 1: Visual Implementation
+**Lead**: `VISUAL-BEHAVIORAL-ANALYST.md`
+**File**: `/decks/final-deck/sessions/SESSION-1_VISUAL-IMPLEMENTATION.md`
+**Focus**:
+- Implement locked slides visually
+- Weave "Find an apartment → Make it a Home" photographic arc
+- Maya persona visual thread
+- Asset generation briefs
+
+### Session 2: Stakeholder Meeting
+**Lead**: `MARKETING-GROWTH-ARCHITECT.md`
+**File**: `/decks/final-deck/sessions/SESSION-2_STAKEHOLDER-MEETING.md`
+**Focus**:
+- Research pending slides (Traction, Projections, The Ask)
+- Prepare meeting facilitation documents
+- Real-time stakeholder input processing
+- Draft remaining slide content
+
+---
+
+## Post-Branch Tasks
+
+1. Merge visual implementation with slide content
+2. Speaker notes refinement
+3. Pitch rehearsal and timing
+4. Final deck assembly

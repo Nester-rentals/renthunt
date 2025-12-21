@@ -29,12 +29,12 @@
 │                                                                         │
 │  [ANCHOR: Current Market Extraction]                                   │
 │                                                                         │
-│  TODAY: The market extracts ₪30,000+ before you move in               │
+│  TODAY: In Tel Aviv, The market extracts ₪30,000+ before you move in:   │
 │                                                                         │
 │  ┌─────────────────────────────────────────────────────────────────┐   │
 │  │                                                                 │   │
 │  │   Key money to previous tenant         ₪14,000                 │   │
-│  │   Realtor fee (renter side)            ₪8,000  ← technically   │   │
+│  │   Realtor fee (Maya's side)            ₪8,000  ← technically   │   │
 │  │                                                   illegal      │   │
 │  │   Realtor fee (landlord side)          ₪8,000                  │   │
 │  │   ──────────────────────────────────────────────────────────   │   │

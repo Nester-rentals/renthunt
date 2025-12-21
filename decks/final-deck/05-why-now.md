@@ -46,8 +46,7 @@
 │        They won't pay ₪30,000 to move in.                              │
 │        They won't tolerate 'technically illegal.'                      │
 │                                                                         │
-│        And the generation that believed the myth?                      │
-│        They're waking up."                                             │
+│        And they're waking up."                                             │
 │                                                                         │
 │  ═══════════════════════════════════════════════════════════════════   │
 │                                                                         │
