@@ -13,19 +13,19 @@
     </linearGradient>
     <!-- Playful wave pattern -->
     <pattern id="wavePattern" x="0" y="0" width="60" height="20" patternUnits="userSpaceOnUse">
-      <path d="M0 10 Q15 0 30 10 Q45 20 60 10" stroke="#A9E9F4" stroke-width="2" fill="none" opacity="0.3"/>
+      <path d="M0 10 Q15 0 30 10 Q45 20 60 10" stroke="#76B0C5" stroke-width="2" fill="none" opacity="0.3"/>
     </pattern>
   </defs>
   
   <!-- Phone Frame -->
-  <rect width="375" height="812" rx="40" fill="#F8FEFF" clip-path="url(#screenClip3v2)"/>
+  <rect width="375" height="812" rx="40" fill="#F6E3D8" clip-path="url(#screenClip3v2)"/>
   
   <!-- LARGE VISIBLE decorative blobs -->
-  <ellipse cx="40" cy="180" rx="120" ry="90" fill="#A9E9F4" opacity="0.4"/>
-  <ellipse cx="350" cy="350" rx="100" ry="80" fill="#BEEDC6" opacity="0.35"/>
-  <ellipse cx="60" cy="550" rx="90" ry="70" fill="#FED1F0" opacity="0.4"/>
-  <ellipse cx="340" cy="700" rx="80" ry="60" fill="#A9E9F4" opacity="0.35"/>
-  <ellipse cx="180" cy="780" rx="100" ry="50" fill="#BEEDC6" opacity="0.3"/>
+  <ellipse cx="40" cy="180" rx="120" ry="90" fill="#76B0C5" opacity="0.4"/>
+  <ellipse cx="350" cy="350" rx="100" ry="80" fill="#E3ABA3" opacity="0.35"/>
+  <ellipse cx="60" cy="550" rx="90" ry="70" fill="#437C97" opacity="0.4"/>
+  <ellipse cx="340" cy="700" rx="80" ry="60" fill="#76B0C5" opacity="0.35"/>
+  <ellipse cx="180" cy="780" rx="100" ry="50" fill="#E3ABA3" opacity="0.3"/>
   
   <!-- Wave pattern overlay -->
   <rect width="375" height="812" fill="url(#wavePattern)" clip-path="url(#screenClip3v2)" opacity="0.4"/>
@@ -44,8 +44,8 @@
   <!-- Friendly mascot/character in header -->
   <g transform="translate(115, 52)">
     <!-- Character body (simple house-person hybrid) -->
-    <ellipse cx="20" cy="28" rx="18" ry="14" fill="#A9E9F4"/>
-    <circle cx="20" cy="14" r="14" fill="#FED1F0"/>
+    <ellipse cx="20" cy="28" rx="18" ry="14" fill="#76B0C5"/>
+    <circle cx="20" cy="14" r="14" fill="#437C97"/>
     <!-- Happy face -->
     <circle cx="14" cy="12" r="3" fill="#374151"/>
     <circle cx="26" cy="12" r="3" fill="#374151"/>
@@ -53,33 +53,33 @@
     <ellipse cx="27" cy="11" rx="1" ry="0.8" fill="white"/>
     <path d="M14 18C16 22 24 22 26 18" stroke="#374151" stroke-width="2" stroke-linecap="round"/>
     <!-- Small house on head -->
-    <path d="M20 0L12 6V12H28V6L20 0Z" fill="#BEEDC6" stroke="#10B981" stroke-width="2"/>
+    <path d="M20 0L12 6V12H28V6L20 0Z" fill="#E3ABA3" stroke="#10B981" stroke-width="2"/>
     <rect x="17" y="8" width="6" height="4" fill="#FFFFFF"/>
   </g>
   
   <!-- Sparkles near character - LARGER -->
-  <circle cx="160" cy="56" r="6" fill="#FED1F0"/>
-  <circle cx="170" cy="72" r="4" fill="#BEEDC6"/>
-  <circle cx="100" cy="68" r="5" fill="#A9E9F4"/>
+  <circle cx="160" cy="56" r="6" fill="#437C97"/>
+  <circle cx="170" cy="72" r="4" fill="#E3ABA3"/>
+  <circle cx="100" cy="68" r="5" fill="#76B0C5"/>
   
   <text x="355" y="78" font-family="system-ui" font-size="14" fill="#6B7280" text-anchor="end">1 of 3</text>
   
   <!-- Main Card with BOUNCY colorful shadows -->
   <g transform="translate(16, 116)">
     <!-- Bouncy offset shadows - VISIBLE -->
-    <rect x="8" y="16" width="343" height="520" rx="28" fill="#FED1F0" opacity="0.5"/>
-    <rect x="4" y="12" width="343" height="520" rx="26" fill="#BEEDC6" opacity="0.4"/>
-    <rect x="0" y="8" width="343" height="520" rx="24" fill="#A9E9F4" opacity="0.3"/>
+    <rect x="8" y="16" width="343" height="520" rx="28" fill="#437C97" opacity="0.5"/>
+    <rect x="4" y="12" width="343" height="520" rx="26" fill="#E3ABA3" opacity="0.4"/>
+    <rect x="0" y="8" width="343" height="520" rx="24" fill="#76B0C5" opacity="0.3"/>
     <!-- Card -->
     <rect width="343" height="520" rx="24" fill="#FFFFFF"/>
     
     <!-- Photo Area with ILLUSTRATED FRAME -->
     <g>
       <!-- Illustrated corner decorations -->
-      <path d="M0 24C0 10.7 10.7 0 24 0H60L40 30H24C14 30 6 22 6 12V24Z" fill="#A9E9F4"/>
-      <path d="M343 24C343 10.7 332.3 0 319 0H283L303 30H319C329 30 337 22 337 12V24Z" fill="#BEEDC6"/>
-      <path d="M0 276C0 286 8 294 18 294H50L30 264H18C8 264 0 272 0 282V276Z" fill="#FED1F0"/>
-      <path d="M343 276C343 286 335 294 325 294H293L313 264H325C335 264 343 272 343 282V276Z" fill="#A9E9F4"/>
+      <path d="M0 24C0 10.7 10.7 0 24 0H60L40 30H24C14 30 6 22 6 12V24Z" fill="#76B0C5"/>
+      <path d="M343 24C343 10.7 332.3 0 319 0H283L303 30H319C329 30 337 22 337 12V24Z" fill="#E3ABA3"/>
+      <path d="M0 276C0 286 8 294 18 294H50L30 264H18C8 264 0 272 0 282V276Z" fill="#437C97"/>
+      <path d="M343 276C343 286 335 294 325 294H293L313 264H325C335 264 343 272 343 282V276Z" fill="#76B0C5"/>
       
       <!-- Photo placeholder -->
       <rect x="6" y="6" width="331" height="282" rx="20" fill="url(#photoGrad3v2)"/>
@@ -89,30 +89,30 @@
       <!-- Photo label badge - illustrated style -->
       <g transform="translate(130, 240)">
         <rect x="0" y="0" width="84" height="32" rx="16" fill="#FFFFFF"/>
-        <rect x="4" y="4" width="24" height="24" rx="12" fill="#A9E9F4"/>
+        <rect x="4" y="4" width="24" height="24" rx="12" fill="#76B0C5"/>
         <!-- Camera icon with face -->
         <rect x="8" y="10" width="16" height="12" rx="3" fill="#0891B2"/>
         <circle cx="16" cy="16" r="4" fill="#FFFFFF"/>
         <circle cx="16" cy="16" r="2" fill="#0891B2"/>
-        <circle cx="21" cy="11" r="2" fill="#BEEDC6"/>
+        <circle cx="21" cy="11" r="2" fill="#E3ABA3"/>
         <text x="34" y="22" font-family="system-ui" font-size="11" font-weight="600" fill="#0891B2">5 photos</text>
       </g>
     </g>
     
     <!-- LARGE sparkles on photo -->
-    <circle cx="300" cy="30" r="10" fill="#FED1F0"/>
-    <circle cx="320" cy="50" r="6" fill="#BEEDC6"/>
-    <circle cx="290" cy="55" r="8" fill="#A9E9F4"/>
-    <circle cx="40" cy="250" r="7" fill="#FED1F0"/>
-    <circle cx="25" cy="235" r="5" fill="#BEEDC6"/>
+    <circle cx="300" cy="30" r="10" fill="#437C97"/>
+    <circle cx="320" cy="50" r="6" fill="#E3ABA3"/>
+    <circle cx="290" cy="55" r="8" fill="#76B0C5"/>
+    <circle cx="40" cy="250" r="7" fill="#437C97"/>
+    <circle cx="25" cy="235" r="5" fill="#E3ABA3"/>
     
     <!-- Match Badge - Illustrated bouncy style -->
     <g transform="translate(215, 12)">
-      <rect x="4" y="4" width="116" height="44" rx="22" fill="#BEEDC6" opacity="0.6"/>
+      <rect x="4" y="4" width="116" height="44" rx="22" fill="#E3ABA3" opacity="0.6"/>
       <rect x="0" y="0" width="116" height="44" rx="22" fill="#10B981"/>
       <!-- Star with face - 3px stroke -->
       <g transform="translate(14, 10)">
-        <path d="M12 2L15 9H23L17 14L19 22L12 18L5 22L7 14L1 9H9L12 2Z" fill="#BEEDC6" stroke="#FFFFFF" stroke-width="3"/>
+        <path d="M12 2L15 9H23L17 14L19 22L12 18L5 22L7 14L1 9H9L12 2Z" fill="#E3ABA3" stroke="#FFFFFF" stroke-width="3"/>
         <!-- Star face -->
         <circle cx="9" cy="11" r="1.5" fill="#10B981"/>
         <circle cx="15" cy="11" r="1.5" fill="#10B981"/>
@@ -124,10 +124,10 @@
     <!-- Save Button - Illustrated with character, 3px stroke -->
     <g transform="translate(34, 34)">
       <circle r="28" fill="#FFFFFF"/>
-      <circle r="26" fill="#FED1F0" opacity="0.4"/>
-      <circle r="4" cx="14" cy="-14" fill="#BEEDC6"/>
+      <circle r="26" fill="#437C97" opacity="0.4"/>
+      <circle r="4" cx="14" cy="-14" fill="#E3ABA3"/>
       <!-- Star with face - LARGE, 3px stroke -->
-      <path d="M0 -16L5 -5H16L8 2L11 14L0 8L-11 14L-8 2L-16 -5H-5L0 -16Z" fill="#FED1F0" stroke="#EC4899" stroke-width="3"/>
+      <path d="M0 -16L5 -5H16L8 2L11 14L0 8L-11 14L-8 2L-16 -5H-5L0 -16Z" fill="#437C97" stroke="#EC4899" stroke-width="3"/>
       <!-- Happy star face -->
       <circle cx="-4" cy="-3" r="2" fill="#EC4899"/>
       <circle cx="4" cy="-3" r="2" fill="#EC4899"/>
@@ -143,7 +143,7 @@
       
       <!-- Location with friendly filled icon with face - 3px stroke -->
       <g transform="translate(0, 64)">
-        <path d="M12 24C12 24 22 16 22 9C22 4 17.5 0 12 0C6.5 0 2 4 2 9C2 16 12 24 12 24Z" fill="#BEEDC6" stroke="#10B981" stroke-width="3"/>
+        <path d="M12 24C12 24 22 16 22 9C22 4 17.5 0 12 0C6.5 0 2 4 2 9C2 16 12 24 12 24Z" fill="#E3ABA3" stroke="#10B981" stroke-width="3"/>
         <circle cx="12" cy="9" r="6" fill="white" stroke="#10B981" stroke-width="2"/>
         <!-- Happy face in pin -->
         <circle cx="9" cy="8" r="1.5" fill="#10B981"/>
@@ -155,14 +155,14 @@
       <!-- Details - Illustrated bubble style - 3px icons -->
       <g transform="translate(0, 106)">
         <!-- Bed bubble -->
-        <rect x="0" y="0" width="75" height="44" rx="22" fill="#A9E9F4"/>
+        <rect x="0" y="0" width="75" height="44" rx="22" fill="#76B0C5"/>
         <rect x="12" y="12" width="28" height="16" rx="4" fill="#FFFFFF" stroke="#0891B2" stroke-width="3"/>
         <path d="M12 20H40" stroke="#0891B2" stroke-width="3"/>
         <text x="48" y="28" font-family="system-ui" font-size="12" font-weight="600" fill="#0891B2">Studio</text>
         
         <!-- Bath bubble -->
         <g transform="translate(85, 0)">
-          <rect x="0" y="0" width="75" height="44" rx="22" fill="#A9E9F4"/>
+          <rect x="0" y="0" width="75" height="44" rx="22" fill="#76B0C5"/>
           <rect x="12" y="10" width="28" height="20" rx="5" fill="#FFFFFF" stroke="#0891B2" stroke-width="3"/>
           <path d="M8 20H44" stroke="#0891B2" stroke-width="3"/>
           <text x="48" y="28" font-family="system-ui" font-size="12" font-weight="600" fill="#0891B2">1 bath</text>
@@ -170,7 +170,7 @@
         
         <!-- Size bubble -->
         <g transform="translate(170, 0)">
-          <rect x="0" y="0" width="90" height="44" rx="22" fill="#BEEDC6"/>
+          <rect x="0" y="0" width="90" height="44" rx="22" fill="#E3ABA3"/>
           <rect x="12" y="10" width="28" height="24" rx="6" fill="#FFFFFF" stroke="#10B981" stroke-width="3"/>
           <text x="48" y="28" font-family="system-ui" font-size="12" font-weight="600" fill="#10B981">32 sqm</text>
         </g>
@@ -178,10 +178,10 @@
       
       <!-- Price - Illustrated badge with sparkle -->
       <g transform="translate(0, 164)">
-        <rect x="-8" y="-12" width="150" height="56" rx="28" fill="#A9E9F4" opacity="0.4"/>
-        <rect x="-4" y="-8" width="142" height="48" rx="24" fill="#A9E9F4"/>
-        <circle cx="130" cy="-4" r="8" fill="#FED1F0"/>
-        <circle cx="140" cy="8" r="5" fill="#BEEDC6"/>
+        <rect x="-8" y="-12" width="150" height="56" rx="28" fill="#76B0C5" opacity="0.4"/>
+        <rect x="-4" y="-8" width="142" height="48" rx="24" fill="#76B0C5"/>
+        <circle cx="130" cy="-4" r="8" fill="#437C97"/>
+        <circle cx="140" cy="8" r="5" fill="#E3ABA3"/>
         <text x="8" y="16" font-family="system-ui" font-size="28" font-weight="800" fill="#0891B2">₪4,200</text>
         <text x="8" y="34" font-family="system-ui" font-size="11" fill="#0891B2">/month</text>
       </g>
@@ -202,9 +202,9 @@
     </g>
     
     <!-- Super Like - bouncy with star face -->
-    <ellipse cx="4" cy="6" rx="36" ry="34" fill="#A9E9F4" opacity="0.5"/>
+    <ellipse cx="4" cy="6" rx="36" ry="34" fill="#76B0C5" opacity="0.5"/>
     <circle r="34" fill="#FFFFFF" stroke="#0891B2" stroke-width="3"/>
-    <path d="M0 -16L5 -5H16L8 2L11 14L0 8L-11 14L-8 2L-16 -5H-5L0 -16Z" fill="#A9E9F4" stroke="#0891B2" stroke-width="3"/>
+    <path d="M0 -16L5 -5H16L8 2L11 14L0 8L-11 14L-8 2L-16 -5H-5L0 -16Z" fill="#76B0C5" stroke="#0891B2" stroke-width="3"/>
     <!-- Star face -->
     <circle cx="-4" cy="-2" r="2" fill="#0891B2"/>
     <circle cx="4" cy="-2" r="2" fill="#0891B2"/>
@@ -212,14 +212,14 @@
     
     <!-- Like - bouncy heart with shine -->
     <g transform="translate(105, 0)">
-      <ellipse cx="4" cy="6" rx="40" ry="38" fill="#FED1F0" opacity="0.5"/>
+      <ellipse cx="4" cy="6" rx="40" ry="38" fill="#437C97" opacity="0.5"/>
       <circle r="40" fill="#FFFFFF" stroke="#EC4899" stroke-width="3"/>
-      <path d="M0 16L-14 4C-18 0 -18 -8 -14 -12C-10 -16 -3 -16 0 -10C3 -16 10 -16 14 -12C18 -8 18 0 14 4L0 16Z" fill="#FED1F0" stroke="#EC4899" stroke-width="3"/>
+      <path d="M0 16L-14 4C-18 0 -18 -8 -14 -12C-10 -16 -3 -16 0 -10C3 -16 10 -16 14 -12C18 -8 18 0 14 4L0 16Z" fill="#437C97" stroke="#EC4899" stroke-width="3"/>
       <!-- Heart shine -->
       <ellipse cx="-6" cy="-5" rx="5" ry="3" fill="white" opacity="0.7"/>
       <!-- Sparkles -->
-      <circle cx="22" cy="-20" r="6" fill="#A9E9F4"/>
-      <circle cx="28" cy="-8" r="4" fill="#BEEDC6"/>
+      <circle cx="22" cy="-20" r="6" fill="#76B0C5"/>
+      <circle cx="28" cy="-8" r="4" fill="#E3ABA3"/>
     </g>
   </g>
   

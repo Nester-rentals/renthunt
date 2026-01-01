@@ -8,49 +8,49 @@
 ## 1. Color Palette ✅ DECIDED
 
 ### **Primary Color**
-**Hex**: `#A9E9F4`  
-**Name**: Light Cyan / Aqua Fresh  
+**Hex**: `#E3ABA3`  
+**Name**: Peach Rose  
 **Usage**: Primary brand color, main CTAs, headers, key UI elements  
-**Behavioral Signal**: Trust, clarity, calm, modern  
-**Pillar Alignment**: Transparency (openness, clarity, visibility)
+**Behavioral Signal**: Warmth, approachability, human connection, caring  
+**Pillar Alignment**: Peace of Mind (calming, grounding) + Caring voice component
 
 ### **Secondary Color**
-**Hex**: `#BEEDC6`  
-**Name**: Mint Green / Soft Sage  
+**Hex**: `#76B0C5`  
+**Name**: Ocean Breeze  
 **Usage**: Secondary elements, backgrounds, success states, supportive UI  
-**Behavioral Signal**: Growth, fairness, peace, approachable  
-**Pillar Alignment**: Fairness (balance, natural harmony) + Peace of Mind (calming, grounding)
+**Behavioral Signal**: Trust, clarity, calm, professional  
+**Pillar Alignment**: Transparency (openness, clarity, visibility)
 
 ### **Whites/Backgrounds**
-**Hex**: `#F8FEFF`  
-**Name**: Ice White / Frost  
+**Hex**: `#F6E3D8`  
+**Name**: Peach Whip  
 **Usage**: Backgrounds, cards, containers, negative space  
-**Behavioral Signal**: Clean, spacious, transparent, breathing room  
-**Pillar Alignment**: Transparency (openness, nothing hidden)
+**Behavioral Signal**: Warm, spacious, welcoming, breathing room  
+**Pillar Alignment**: Fairness (balance, natural harmony) + warmth
 
 ### **Accent Color**
-**Hex**: `#FED1F0`  
-**Name**: Soft Pink / Blush  
-**Usage**: Accent highlights, interactive states, emotional moments, "home-making" features  
-**Behavioral Signal**: Warmth, caring, approachability, emotional connection  
-**Pillar Alignment**: Caring voice component (compassion, human touch)
+**Hex**: `#437C97`  
+**Name**: Deep Aqua  
+**Usage**: Accent highlights, interactive states, emphasis, depth  
+**Behavioral Signal**: Trust, stability, professional depth  
+**Pillar Alignment**: Transparency (credibility, authority)
 
 ---
 
 ## Color Palette Analysis
 
-### **Visual Identity Positioning**: Soft Modern Fresh
-- **Temperature**: Cool-to-neutral with warm accent (60% cool, 40% warm)
-- **Emotional Territory**: Hope + Empowerment (light, airy, optimistic)
-- **Trust Signal**: Trust through clarity and transparency (cyan + mint)
-- **Warmth Signal**: Caring through soft pink accent
-- **Differentiation**: Fresh, modern, youthful vs. competitors' heavy blues
+### **Visual Identity Positioning**: Warm Peach + Ocean
+- **Temperature**: Warm-to-cool balance (50% warm peach, 50% cool ocean)
+- **Emotional Territory**: Hope + Empowerment + Warmth (approachable, human, trustworthy)
+- **Trust Signal**: Trust through Ocean Breeze clarity + Deep Aqua authority
+- **Warmth Signal**: Caring through Peach Rose primary + Peach Whip backgrounds
+- **Differentiation**: Warm-forward palette vs. competitors' cold blues or corporate grays
 
 ### **Strategic Alignment**
-✅ **Tagline** ("Find apartment + make it home"): Pink accent carries "home-making" emotional warmth  
-✅ **Trust Infrastructure**: Cyan + mint = trust without corporate coldness  
-✅ **Caregiver Archetype**: Pink accent = protective, supportive, caring  
-✅ **Competitive Differentiation**: Light, fresh palette vs. Yad2/Madlan dark blues
+✅ **Tagline** ("Find apartment + make it home"): Peach Rose carries "home-making" emotional warmth  
+✅ **Trust Infrastructure**: Ocean Breeze + Deep Aqua = trust with human warmth  
+✅ **Caregiver Archetype**: Peach Rose primary = protective, supportive, caring  
+✅ **Competitive Differentiation**: Warm peach + ocean palette vs. Yad2/Madlan cold blues
 
 ### **Mobile-First Considerations**
 - High contrast between primary colors and white backgrounds ✅
@@ -237,49 +237,49 @@ System/Error (Miriam Libre Regular): 16px (1rem) - 1.5 line-height
 
 ## Notes & Observations
 
-**Color Palette Direction**: The chosen palette (light cyan, mint, pink) creates a "soft modern fresh" identity that strongly differentiates from competitors. This is a lighter, more optimistic direction than typical trust-heavy rental platforms. The palette communicates:
-- **Approachability** (not intimidating corporate)
-- **Hope & renewal** (fresh start, new beginning)
-- **Transparency** (light, nothing hidden)
-- **Caring touch** (pink warmth without sentimentality)
+**Color Palette Direction**: The chosen palette (peach rose, ocean breeze, deep aqua) creates a "warm peach + ocean" identity that strongly differentiates from competitors. This is a warm-forward, human-centered direction that balances trust with approachability. The palette communicates:
+- **Warmth & approachability** (peach rose primary)
+- **Trust & clarity** (ocean breeze secondary)
+- **Depth & authority** (deep aqua accent)
+- **Welcoming spaces** (peach whip backgrounds)
 
-**Strategic Trade-off**: This palette prioritizes approachability and differentiation over immediate "heavy trust" signaling. It assumes trust will emerge from experience (aligned with message pillar strategy: trust as emergent property, not claimed).
+**Strategic Trade-off**: This palette prioritizes human warmth and emotional connection while maintaining professional trust signals. It assumes trust will emerge from experience combined with warm, caring design (aligned with message pillar strategy: trust as emergent property, not claimed).
 
-**Mobile-First Fit**: Light palette works well for mobile screens, creates airy feeling even on small displays. Pink accent provides visual interest without overwhelming.
-
----
-
-**Last Updated**: November 25, 2025, 12:22 PM UTC+2
+**Mobile-First Fit**: Warm palette works well for mobile screens, creates inviting feeling even on small displays. Ocean accents provide professional depth without coldness.
 
 ---
 
-## Visual Identity Summary: "Soft Modern Fresh"
+**Last Updated**: December 21, 2025, 4:33 PM UTC+2
 
-### **Color System**: Light Optimistic Fresh
-- Light cyan primary (#A9E9F4) + mint secondary (#BEEDC6)
-- Ice white backgrounds (#F8FEFF) + pink accent (#FED1F0)
-- Communicates: transparency, hope, renewal, caring warmth
+---
+
+## Visual Identity Summary: "Warm Peach + Ocean"
+
+### **Color System**: Warm Peach + Ocean Trust
+- Peach Rose primary (#E3ABA3) + Ocean Breeze secondary (#76B0C5)
+- Peach Whip backgrounds (#F6E3D8) + Deep Aqua accent (#437C97)
+- Communicates: warmth, trust, clarity, human connection, professional depth
 
 ### **Typography System**: Cultural Sophisticated Technical
 - Display serif (Suez One) + humanist body (Assistant) + geometric system (Miriam Libre)
 - Communicates: premium quality, cultural authenticity, technical transparency
 - All fonts by Israeli designers (Michal Sahar, Ben Nathan)
 
-### **Strategic Positioning**: Premium Transparent Trust
-- Differentiates through lightness (vs. competitors' dark blue heaviness)
-- Expresses transparency through color (nothing hidden) + typography (system font for system messages)
-- Balances warmth (pink, humanist sans) with professionalism (serif, geometric sans)
+### **Strategic Positioning**: Warm Professional Trust
+- Differentiates through warmth (vs. competitors' cold blues or corporate grays)
+- Expresses transparency through color (peach warmth + ocean clarity) + typography (system font for system messages)
+- Balances warmth (peach, humanist sans) with professionalism (serif, deep aqua)
 - Cultural resonance through locally-designed Hebrew typography
 
 ### **Brand Archetype Expression**:
-- **Caregiver**: Pink accent, humanist body font, soft color palette
+- **Caregiver**: Peach Rose primary, humanist body font, warm color palette
 - **Trust Infrastructure**: Structured typography hierarchy, transparent system messaging
 - **Premium Accessibility**: Serif headlines = quality, humanist body = approachable
 
 ### **Competitive Differentiation**:
 | Aspect | Yad2/Madlan | Nester |
 |--------|------------|--------|
-| Color | Heavy blues, dark | Light cyan/mint, fresh |
+| Color | Heavy blues, dark | Warm peach + ocean, fresh |
 | Typography | Single sans-serif | Three-font hierarchy (serif + sans) |
-| Feel | Corporate, heavy | Light, optimistic, warm |
-| Trust Signal | Blue dominance | Transparency through design |
+| Feel | Corporate, heavy | Warm, trustworthy, human |
+| Trust Signal | Blue dominance | Warmth + clarity through design |

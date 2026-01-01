@@ -6,43 +6,43 @@
       <rect x="0" y="0" width="375" height="812" rx="40"/>
     </clipPath>
     <linearGradient id="detailPhoto3" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#A9E9F4"/>
-      <stop offset="50%" style="stop-color:#BEEDC6"/>
-      <stop offset="100%" style="stop-color:#FED1F0"/>
+      <stop offset="0%" style="stop-color:#76B0C5"/>
+      <stop offset="50%" style="stop-color:#E3ABA3"/>
+      <stop offset="100%" style="stop-color:#437C97"/>
     </linearGradient>
   </defs>
   
   <!-- Phone Frame - Nester Ice White with blobs -->
-  <rect width="375" height="812" rx="40" fill="#F8FEFF" clip-path="url(#detailClip3)"/>
+  <rect width="375" height="812" rx="40" fill="#F6E3D8" clip-path="url(#detailClip3)"/>
   <!-- Decorative background blobs -->
-  <ellipse cx="350" cy="450" rx="80" ry="60" fill="#A9E9F4" opacity="0.1"/>
-  <ellipse cx="30" cy="600" rx="60" ry="45" fill="#BEEDC6" opacity="0.1"/>
-  <ellipse cx="360" cy="750" rx="50" ry="35" fill="#FED1F0" opacity="0.08"/>
+  <ellipse cx="350" cy="450" rx="80" ry="60" fill="#76B0C5" opacity="0.1"/>
+  <ellipse cx="30" cy="600" rx="60" ry="45" fill="#E3ABA3" opacity="0.1"/>
+  <ellipse cx="360" cy="750" rx="50" ry="35" fill="#437C97" opacity="0.08"/>
   
   <!-- Hero Photo Area -->
   <rect y="0" width="375" height="280" fill="url(#detailPhoto3)"/>
   <text x="187" y="130" font-family="system-ui" font-size="12" fill="#0891B2" text-anchor="middle">hero_apt_1_baseline_staged.png</text>
   <text x="187" y="150" font-family="system-ui" font-size="11" fill="#0891B2" text-anchor="middle">Full apartment view</text>
   <!-- Decorative sparkles on photo -->
-  <circle cx="320" cy="50" r="5" fill="#FED1F0"/>
-  <circle cx="335" cy="65" r="3" fill="#A9E9F4"/>
-  <circle cx="340" cy="40" r="4" fill="#BEEDC6"/>
+  <circle cx="320" cy="50" r="5" fill="#437C97"/>
+  <circle cx="335" cy="65" r="3" fill="#76B0C5"/>
+  <circle cx="340" cy="40" r="4" fill="#E3ABA3"/>
   
   <!-- Back Button - Expressive filled -->
   <circle cx="36" cy="60" r="22" fill="#FFFFFF"/>
-  <circle cx="36" cy="60" r="20" fill="#A9E9F4" fill-opacity="0.3"/>
+  <circle cx="36" cy="60" r="20" fill="#76B0C5" fill-opacity="0.3"/>
   <path d="M44 60L28 60M28 60L36 52M28 60L36 68" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   
   <!-- Share Button - expressive -->
   <circle cx="339" cy="60" r="22" fill="#FFFFFF"/>
-  <circle cx="339" cy="60" r="20" fill="#BEEDC6" fill-opacity="0.3"/>
+  <circle cx="339" cy="60" r="20" fill="#E3ABA3" fill-opacity="0.3"/>
   <path d="M339 48V64M339 64L331 56M339 64L347 56" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" transform="rotate(90, 339, 56)"/>
   <path d="M329 68H349" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
   
   <!-- Save Button - expressive with fill -->
   <circle cx="295" cy="60" r="22" fill="#FFFFFF"/>
-  <circle cx="295" cy="60" r="20" fill="#FED1F0" fill-opacity="0.4"/>
-  <path d="M295 47L299 56L309 56.5L302 62L303 72L295 68L287 72L288 62L281 56.5L291 56L295 47Z" fill="#FED1F0" stroke="#EC4899" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="295" cy="60" r="20" fill="#437C97" fill-opacity="0.4"/>
+  <path d="M295 47L299 56L309 56.5L302 62L303 72L295 68L287 72L288 62L281 56.5L291 56L295 47Z" fill="#437C97" stroke="#EC4899" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   <ellipse cx="289" cy="55" rx="2.5" ry="2" fill="white" opacity="0.7"/>
   
   <!-- Photo Indicators - playful pills -->
@@ -64,7 +64,7 @@
     
     <!-- Location - expressive friendly icon with face -->
     <g transform="translate(0, 38)">
-      <path d="M10 18C10 18 17 12 17 7C17 3 13.4 0 10 0C6.6 0 3 3 3 7C3 12 10 18 10 18Z" fill="#BEEDC6" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M10 18C10 18 17 12 17 7C17 3 13.4 0 10 0C6.6 0 3 3 3 7C3 12 10 18 10 18Z" fill="#E3ABA3" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="10" cy="7" r="4" fill="white" stroke="#10B981" stroke-width="2"/>
       <!-- Tiny happy face -->
       <circle cx="8" cy="6" r="0.8" fill="#374151"/>
@@ -75,7 +75,7 @@
     
     <!-- Price with playful badge -->
     <g transform="translate(0, 78)">
-      <rect x="-6" y="-22" width="130" height="48" rx="16" fill="#A9E9F4" fill-opacity="0.2"/>
+      <rect x="-6" y="-22" width="130" height="48" rx="16" fill="#76B0C5" fill-opacity="0.2"/>
       <text x="0" y="0" font-family="system-ui" font-size="30" font-weight="800" fill="#0891B2">₪4,200</text>
       <text x="0" y="20" font-family="system-ui" font-size="12" fill="#6B7280">/month</text>
     </g>
@@ -83,9 +83,9 @@
   
   <!-- Divider - playful with dots -->
   <g transform="translate(20, 408)">
-    <circle cx="0" cy="0" r="3" fill="#A9E9F4"/>
-    <line x1="15" y1="0" x2="320" y2="0" stroke="#A9E9F4" stroke-width="2" stroke-dasharray="8,8"/>
-    <circle cx="335" cy="0" r="3" fill="#FED1F0"/>
+    <circle cx="0" cy="0" r="3" fill="#76B0C5"/>
+    <line x1="15" y1="0" x2="320" y2="0" stroke="#76B0C5" stroke-width="2" stroke-dasharray="8,8"/>
+    <circle cx="335" cy="0" r="3" fill="#437C97"/>
   </g>
   
   <!-- Details Grid - Expressive filled icons -->
@@ -95,16 +95,16 @@
     <g transform="translate(0, 20)">
       <!-- Bedrooms - expressive filled -->
       <g>
-        <rect x="0" y="0" width="80" height="68" rx="16" fill="#A9E9F4" fill-opacity="0.2" stroke="#A9E9F4" stroke-width="1"/>
-        <rect x="24" y="14" width="32" height="18" rx="4" fill="#A9E9F4" stroke="#0891B2" stroke-width="2.5"/>
+        <rect x="0" y="0" width="80" height="68" rx="16" fill="#76B0C5" fill-opacity="0.2" stroke="#76B0C5" stroke-width="1"/>
+        <rect x="24" y="14" width="32" height="18" rx="4" fill="#76B0C5" stroke="#0891B2" stroke-width="2.5"/>
         <path d="M24 22C24 22 32 17 40 17C48 17 56 22 56 22" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round"/>
         <text x="40" y="56" font-family="system-ui" font-size="12" font-weight="600" fill="#0891B2" text-anchor="middle">Studio</text>
       </g>
       
       <!-- Bathrooms - expressive -->
       <g transform="translate(90, 0)">
-        <rect x="0" y="0" width="80" height="68" rx="16" fill="#A9E9F4" fill-opacity="0.2" stroke="#A9E9F4" stroke-width="1"/>
-        <rect x="24" y="12" width="32" height="22" rx="6" fill="#A9E9F4" stroke="#0891B2" stroke-width="2.5"/>
+        <rect x="0" y="0" width="80" height="68" rx="16" fill="#76B0C5" fill-opacity="0.2" stroke="#76B0C5" stroke-width="1"/>
+        <rect x="24" y="12" width="32" height="22" rx="6" fill="#76B0C5" stroke="#0891B2" stroke-width="2.5"/>
         <path d="M18 22H62" stroke="#0891B2" stroke-width="2.5" stroke-linecap="round"/>
         <circle cx="40" cy="28" r="3" fill="white"/>
         <text x="40" y="56" font-family="system-ui" font-size="12" font-weight="600" fill="#0891B2" text-anchor="middle">1 Bath</text>
@@ -112,14 +112,14 @@
       
       <!-- Size - green fill -->
       <g transform="translate(180, 0)">
-        <rect x="0" y="0" width="80" height="68" rx="16" fill="#BEEDC6" fill-opacity="0.3" stroke="#BEEDC6" stroke-width="1"/>
-        <rect x="24" y="12" width="32" height="22" rx="6" fill="#BEEDC6" stroke="#10B981" stroke-width="2.5"/>
+        <rect x="0" y="0" width="80" height="68" rx="16" fill="#E3ABA3" fill-opacity="0.3" stroke="#E3ABA3" stroke-width="1"/>
+        <rect x="24" y="12" width="32" height="22" rx="6" fill="#E3ABA3" stroke="#10B981" stroke-width="2.5"/>
         <text x="40" y="56" font-family="system-ui" font-size="12" font-weight="600" fill="#10B981" text-anchor="middle">32 sqm</text>
       </g>
       
       <!-- Floor - playful stairs -->
       <g transform="translate(270, 0)">
-        <rect x="0" y="0" width="65" height="68" rx="16" fill="#FED1F0" fill-opacity="0.2" stroke="#FED1F0" stroke-width="1"/>
+        <rect x="0" y="0" width="65" height="68" rx="16" fill="#437C97" fill-opacity="0.2" stroke="#437C97" stroke-width="1"/>
         <path d="M18 14V38M18 38H46M28 26H46M18 14H46" stroke="#EC4899" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
         <text x="32" y="56" font-family="system-ui" font-size="12" font-weight="600" fill="#EC4899" text-anchor="middle">3rd</text>
       </g>
@@ -131,16 +131,16 @@
     <text x="0" y="0" font-family="system-ui" font-size="14" font-weight="600" fill="#111827">Amenities</text>
     
     <g transform="translate(0, 18)">
-      <rect x="0" y="0" width="75" height="36" rx="18" fill="#A9E9F4"/>
+      <rect x="0" y="0" width="75" height="36" rx="18" fill="#76B0C5"/>
       <text x="37" y="24" font-family="system-ui" font-size="12" font-weight="600" fill="#0891B2" text-anchor="middle">Balcony</text>
       
-      <rect x="85" y="0" width="55" height="36" rx="18" fill="#BEEDC6"/>
+      <rect x="85" y="0" width="55" height="36" rx="18" fill="#E3ABA3"/>
       <text x="112" y="24" font-family="system-ui" font-size="12" font-weight="600" fill="#10B981" text-anchor="middle">A/C</text>
       
-      <rect x="150" y="0" width="90" height="36" rx="18" fill="#A9E9F4"/>
+      <rect x="150" y="0" width="90" height="36" rx="18" fill="#76B0C5"/>
       <text x="195" y="24" font-family="system-ui" font-size="12" font-weight="600" fill="#0891B2" text-anchor="middle">Furnished</text>
       
-      <rect x="250" y="0" width="60" height="36" rx="18" fill="#FED1F0"/>
+      <rect x="250" y="0" width="60" height="36" rx="18" fill="#437C97"/>
       <text x="280" y="24" font-family="system-ui" font-size="12" font-weight="600" fill="#EC4899" text-anchor="middle">Pets 🐾</text>
     </g>
   </g>
@@ -158,10 +158,10 @@
   <line x1="0" y1="700" x2="375" y2="700" stroke="#E5E7EB" stroke-width="1"/>
   
   <g transform="translate(20, 718)">
-    <rect x="0" y="0" width="160" height="56" rx="20" fill="#A9E9F4" fill-opacity="0.3" stroke="#0891B2" stroke-width="2"/>
+    <rect x="0" y="0" width="160" height="56" rx="20" fill="#76B0C5" fill-opacity="0.3" stroke="#0891B2" stroke-width="2"/>
     <!-- Message icon expressive -->
-    <rect x="40" y="15" width="24" height="18" rx="6" fill="#A9E9F4" stroke="#0891B2" stroke-width="2.5"/>
-    <path d="M36 33L44 40L52 33" fill="#A9E9F4" stroke="#0891B2" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="40" y="15" width="24" height="18" rx="6" fill="#76B0C5" stroke="#0891B2" stroke-width="2.5"/>
+    <path d="M36 33L44 40L52 33" fill="#76B0C5" stroke="#0891B2" stroke-width="2.5" stroke-linejoin="round"/>
     <path d="M40 22H58M40 28H52" stroke="#0891B2" stroke-width="2" stroke-linecap="round"/>
     <text x="100" y="35" font-family="system-ui" font-size="14" font-weight="700" fill="#0891B2">Message</text>
   </g>
@@ -169,8 +169,8 @@
   <g transform="translate(195, 718)">
     <rect x="0" y="0" width="160" height="56" rx="20" fill="#0891B2"/>
     <!-- Sparkle -->
-    <circle cx="30" cy="15" r="4" fill="#A9E9F4"/>
-    <circle cx="140" cy="40" r="3" fill="#BEEDC6"/>
+    <circle cx="30" cy="15" r="4" fill="#76B0C5"/>
+    <circle cx="140" cy="40" r="3" fill="#E3ABA3"/>
     <text x="80" y="35" font-family="system-ui" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Schedule Visit ✨</text>
   </g>
   

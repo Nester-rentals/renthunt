@@ -14,12 +14,12 @@
     </linearGradient>
     <!-- Subtle cyan card shadow -->
     <filter id="cardShadow1r" x="-10%" y="-10%" width="120%" height="120%">
-      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#A9E9F4" flood-opacity="0.15"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#76B0C5" flood-opacity="0.15"/>
     </filter>
   </defs>
   
   <!-- Phone Frame - Nester Ice White -->
-  <rect width="375" height="812" rx="40" fill="#F8FEFF" clip-path="url(#screenClip1r)"/>
+  <rect width="375" height="812" rx="40" fill="#F6E3D8" clip-path="url(#screenClip1r)"/>
   
   <!-- Status Bar -->
   <rect y="0" width="375" height="44" fill="#FFFFFF"/>
@@ -49,7 +49,7 @@
     
     <!-- Match Badge - Nester mint with subtle glow -->
     <rect x="231" y="16" width="96" height="30" rx="15" fill="#10B981"/>
-    <rect x="232" y="17" width="94" height="28" rx="14" fill="#BEEDC6" fill-opacity="0.3"/>
+    <rect x="232" y="17" width="94" height="28" rx="14" fill="#E3ABA3" fill-opacity="0.3"/>
     <!-- Star icon - 2px organic stroke -->
     <g transform="translate(245, 23)">
       <path d="M7 1C7 1 8.5 5 9 5.5C9.5 6 13 6.5 13 6.5C13 6.5 10 9 9.5 9.5C9 10 10 14 10 14C10 14 7 12 7 12C7 12 4 14 4 14C4 14 5 10 4.5 9.5C4 9 1 6.5 1 6.5C1 6.5 4.5 6 5 5.5C5.5 5 7 1 7 1Z" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>

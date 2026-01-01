@@ -53,7 +53,7 @@ For pre-seed investor deck: **Direction 1 foundation + selective Direction 3 war
 | **Message Pillars** | Fairness → Transparency → Peace of Mind → Trust |
 | **Voice** | Direct → Transparent → Caring |
 | **Tagline** | "למצוא דירה ולעשות ממנה בית" |
-| **Color Palette** | Cyan #A9E9F4, Mint #BEEDC6, Pink #FED1F0, Ice White #F8FEFF |
+| **Color Palette** | Peach Rose #E3ABA3, Ocean Breeze #76B0C5, Deep Aqua #437C97, Peach Whip #F6E3D8 |
 | **Typography** | Suez One (display) + Assistant (body) + Miriam Libre (system) |
 
 ### What's Pending
@@ -99,7 +99,7 @@ For pre-seed investor deck: **Direction 1 foundation + selective Direction 3 war
 - Minimal illustration (onboarding/empty states only)
 - Icons: 2px organic rounded stroke, single color
 - Typography prominence, minimal decoration
-- Ice White + cyan accents
+- Peach Whip + Ocean Breeze accents
 
 **Behavioral Prediction**:
 - **System 1**: "This is serious, credible"

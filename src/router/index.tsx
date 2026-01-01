@@ -3,6 +3,12 @@ import { RootLayout } from '@/components/layout/RootLayout';
 import { OnboardingLayout } from '@/components/layout/OnboardingLayout';
 import { MobileAppShell } from '@/components/layout/MobileAppShell';
 
+// Landing Page Components
+import { LandingPage } from '@/components/pages/landing/LandingPage';
+import { LandlordWizard } from '@/components/pages/landing/wizards/LandlordWizard';
+import { RealtorWizard } from '@/components/pages/landing/wizards/RealtorWizard';
+import { RenterWizard } from '@/components/pages/landing/wizards/RenterWizard';
+
 // Onboarding Screens
 import { WelcomeScreen } from '@/screens/onboarding/WelcomeScreen';
 import { LivingSituationScreen } from '@/screens/onboarding/LivingSituationScreen';
@@ -25,61 +31,86 @@ export const router = createBrowserRouter([
     children: [
       {
         index: true,
-        element: <Navigate to="/onboarding" replace />,
+        element: <LandingPage />,
       },
       {
-        path: 'onboarding',
-        element: <OnboardingLayout />,
+        path: 'join',
         children: [
           {
-            index: true,
-            element: <WelcomeScreen />,
+            path: 'landlord',
+            element: <LandlordWizard />,
           },
           {
-            path: 'living-situation',
-            element: <LivingSituationScreen />,
+            path: 'realtor',
+            element: <RealtorWizard />,
           },
           {
-            path: 'location',
-            element: <LocationScreen />,
-          },
-          {
-            path: 'budget',
-            element: <BudgetScreen />,
-          },
-          {
-            path: 'timeline',
-            element: <TimelineScreen />,
-          },
-          {
-            path: 'roommate-preferences',
-            element: <RoommatePreferencesScreen />,
-          },
-          {
-            path: 'review',
-            element: <ReviewScreen />,
+            path: 'renter',
+            element: <RenterWizard />,
           },
         ],
       },
       {
-        path: '/',
-        element: <MobileAppShell />,
+        path: 'app',
         children: [
           {
-            path: 'home',
-            element: <HomeScreen />,
+            index: true,
+            element: <Navigate to="/app/onboarding" replace />,
           },
           {
-            path: 'shortlist',
-            element: <ShortlistScreen />,
+            path: 'onboarding',
+            element: <OnboardingLayout />,
+            children: [
+              {
+                index: true,
+                element: <WelcomeScreen />,
+              },
+              {
+                path: 'living-situation',
+                element: <LivingSituationScreen />,
+              },
+              {
+                path: 'location',
+                element: <LocationScreen />,
+              },
+              {
+                path: 'budget',
+                element: <BudgetScreen />,
+              },
+              {
+                path: 'timeline',
+                element: <TimelineScreen />,
+              },
+              {
+                path: 'roommate-preferences',
+                element: <RoommatePreferencesScreen />,
+              },
+              {
+                path: 'review',
+                element: <ReviewScreen />,
+              },
+            ],
           },
           {
-            path: 'viewings',
-            element: <ViewingsScreen />,
-          },
-          {
-            path: 'profile',
-            element: <ProfileScreen />,
+            element: <MobileAppShell />,
+            children: [
+              {
+                path: 'home',
+                element: <HomeScreen />,
+              },
+              {
+                path: 'shortlist',
+                element: <ShortlistScreen />,
+              },
+              {
+                path: 'viewings',
+                element: <ViewingsScreen />,
+              },
+              {
+                path: 'profile',
+                element: <ProfileScreen />,
+              },
+            ],
           },
         ],
       },

@@ -49,7 +49,7 @@ Applied Shadow Crew systematic exploration techniques (Self-Ask, Chain of Knowle
 - **User Agency**: User creates "בית" (home), not platform claim
 
 **Fixed Visual Elements** (decided, non-negotiable):
-- **Color Palette**: Soft Modern Fresh (#A9E9F4 cyan, #BEEDC6 mint, #F8FEFF ice white, #FED1F0 pink)
+- **Color Palette**: Warm Peach + Ocean (#E3ABA3 peach rose, #76B0C5 ocean breeze, #F6E3D8 peach whip, #437C97 deep aqua)
 - **Typography**: Suez One (display serif) + Assistant (humanist sans body) + Miriam Libre (geometric sans system)
 
 **Variable Elements** (this exploration):
@@ -65,7 +65,7 @@ Applied Shadow Crew systematic exploration techniques (Self-Ask, Chain of Knowle
 - Organic rounded line icons
 - 2px stroke weight, soft corners
 - Humanist influence matching Assistant typography
-- Single-color with cyan/mint/pink accent variations
+- Single-color with peach rose/ocean breeze/deep aqua accent variations
 - Functional clarity with warmth
 
 **Photography Approach**:

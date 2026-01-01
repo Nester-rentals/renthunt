@@ -88,7 +88,7 @@
 
 ### Visual Language
 - Illustrated characters experiencing pain points (worried expressions, confusion)
-- Warm colors even in problem framing (soft cyan, mint backgrounds)
+- Warm colors even in problem framing (peach rose, ocean breeze backgrounds)
 - Statistics in bubble/cloud shapes, not harsh grids
 - Approachable data visualization
 
@@ -257,8 +257,8 @@
 - Data: Clear, readable
 
 ### Color Application
-- Warm backgrounds (Ice White, soft Cyan/Mint)
-- Accent colors for emphasis
+- Warm backgrounds (Peach Whip #F6E3D8, Peach Rose #E3ABA3)
+- Ocean accents (Ocean Breeze #76B0C5, Deep Aqua #437C97)
 - Statistics in approachable shapes
 
 ---
