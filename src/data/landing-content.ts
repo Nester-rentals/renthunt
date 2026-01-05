@@ -24,6 +24,11 @@ export const landingContent = {
         cta: "Get Early Access",
         tagline: "The Demand Door"
       }
+    },
+    footer: {
+      about: "About",
+      whoWeAre: "Who are we?",
+      whatWeDo: "What are we trying to do?"
     }
   },
   he: {
@@ -51,6 +56,11 @@ export const landingContent = {
         cta: "קבלו גישה מוקדמת",
         tagline: "דלת הדיירים"
       }
+    },
+    footer: {
+      about: "אודות",
+      whoWeAre: "מי אנחנו?",
+      whatWeDo: "מה אנחנו מנסים לעשות?"
     }
   }
 } as const;

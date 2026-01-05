@@ -18,6 +18,44 @@
 | **BRANDING - Visual Identity** | ✅ COMPLETE | 2025-11-25 | 2025-12-05 | 100% |
 | **BRANDING - Deck Narrative** | 🔄 IN PROGRESS | 2025-12-07 | — | 55% |
 | **BRANDING - Factual Validation** | ✅ COMPLETE | 2025-12-16 | 2025-12-16 | 100% |
+| **IMPLEMENT - Landing Page** | 🔄 IN PROGRESS | 2026-01-01 | — | 60% |
+
+---
+
+## IMPLEMENT Phase - Landing Page (New)
+
+### ✅ Core Architecture
+**Status**: COMPLETE
+**Completed**: 2026-01-01
+**Deliverables**:
+- ✅ **Layout System**: "Trifecta" split-screen (desktop) / stack (mobile)
+- ✅ **Golden Ratio**: Applied to vertical spacing and text positioning (61.8%)
+- ✅ **Responsive Engine**: JS-based breakpoint handling bypassing Tailwind v4 limitations
+
+### ✅ Component Library
+**Status**: COMPLETE
+**Completed**: 2026-01-01
+**Deliverables**:
+- ✅ `PersonaCard`: Cinematic background visuals with hover crossfades
+- ✅ `Header`: Minimalist white header with inline language toggle
+- ✅ `Footer`: Standard bilingual footer
+
+### ✅ Refinement (Figma Integration)
+**Status**: COMPLETE
+**Completed**: 2026-01-05
+**Deliverables**:
+- ✅ **Header**: Gradient background, new layout (Toggle/Logo/Menu), flag stack toggle
+- ✅ **Personas**: Variant-based flex layouts (Landlord/Renter/Realtor), correct text positioning
+- ✅ **Footer**: Vertical white layout, "About" section, brand line
+- ✅ **Design System**: `landing-tokens.ts` created, Miriam Libre font added
+- ✅ **Clean Code**: Dead code deleted (DesktopSplit/MobileStack), JS-responsive hacks removed
+
+### 🔄 Next Steps
+**Status**: PENDING
+**Planned**: Next Session
+**Tasks**:
+- Fine-tune animations for "cinematic" feel (if needed)
+- Strict golden ratio enforcement checks
 
 ---
 

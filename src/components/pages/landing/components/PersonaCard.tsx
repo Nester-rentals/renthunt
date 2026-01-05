@@ -1,7 +1,9 @@
 import { motion } from 'framer-motion';
 import { cn } from '@/lib/utils';
+import { landingTokens } from '@/constants/landing-tokens';
 
 interface PersonaCardProps {
+  variant: 'landlord' | 'renter' | 'realtor';
   title: string;
   subtitle: string;
   cta: string;
@@ -9,10 +11,10 @@ interface PersonaCardProps {
   bgImageHover: string;
   onClick?: () => void;
   className?: string;
-  isRtl?: boolean;
 }
 
 export const PersonaCard = ({
+  variant,
   title,
   subtitle,
   cta,
@@ -20,54 +22,128 @@ export const PersonaCard = ({
   bgImageHover,
   onClick,
   className,
-  isRtl = false
 }: PersonaCardProps) => {
+  const isRenter = variant === 'renter';
+  const isLandlord = variant === 'landlord';
+  const isRealtor = variant === 'realtor';
+
+  const buttonBg = isRenter 
+    ? landingTokens.colors.coral.dark 
+    : landingTokens.colors.teal.dark;
+    
+  const buttonText = isRenter 
+    ? landingTokens.colors.coral.light 
+    : 'white';
+
+  const titleColor = landingTokens.colors.coral.cream;
+  const subtitleColor = landingTokens.colors.coral.dark;
+
+  const textShadowStyle = {
+    textShadow: isRenter 
+      ? '0px 0px 6px #664944'
+      : '0px 0px 13px #664944'
+  };
+
+  const subtitleShadowStyle = {
+    textShadow: isRenter
+      ? '0px 0px 6px #e3aba3'
+      : '0px 0px 4px #437c97'
+  };
+
+  // Figma padding specs per variant
+  const cardPadding = isRenter 
+    ? 'px-[10px] py-0' 
+    : 'pt-[90px] pb-0 px-[10px]';
+
   return (
     <div 
       className={cn(
-        "relative w-full h-full min-h-0 overflow-hidden cursor-pointer group",
+        "relative w-full h-full min-h-px min-w-px overflow-hidden cursor-pointer group flex flex-col items-start justify-end",
+        cardPadding,
         className
       )}
+      style={{ flex: '1 0 0' }}
       onClick={onClick}
     >
-      {/* Background Images - Crop bottom 10% */}
+      {/* Background Images */}
       <img 
         src={bgImageDefault}
         alt=""
-        className="absolute top-0 left-0 w-full h-[110%] object-cover object-top transition-opacity duration-700 ease-in-out group-hover:opacity-0"
+        className="absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-700 ease-in-out group-hover:opacity-0 pointer-events-none"
       />
       <img 
         src={bgImageHover}
         alt=""
-        className="absolute top-0 left-0 w-full h-[110%] object-cover object-top opacity-0 transition-opacity duration-700 ease-in-out group-hover:opacity-100"
+        className="absolute inset-0 w-full h-full object-cover object-center opacity-0 transition-opacity duration-700 ease-in-out group-hover:opacity-100 pointer-events-none"
       />
       
-      {/* Dark Overlay - Golden ratio gradient */}
-      <div 
-        className="absolute inset-0 z-10"
-        style={{
-          background: 'linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.6) 38.2%, rgba(0,0,0,0.1) 61.8%, rgba(0,0,0,0.05) 100%)'
-        }}
-      />
-      
-      {/* Content - Positioned at golden ratio point (top of bottom 38.2%) */}
+      {/* Content Layout - Different structure per variant */}
       <div 
         className={cn(
-          "absolute left-0 right-0 z-20 flex flex-col p-4 md:p-6",
-          isRtl ? "items-end text-right" : "items-start text-left"
+          "relative z-20 flex flex-col min-h-px min-w-px w-full",
+          isRenter 
+            ? "items-center justify-between pt-[20px] pb-[50px]" 
+            : "gap-[30px] justify-end py-[40px]",
+          isLandlord && "items-start pl-[10px]",
+          isRealtor && "items-end pr-[10px]"
         )}
-        style={{ top: '61.8%' }}
+        style={{ flex: '1 0 0' }}
       >
-        <h2 className="text-lg md:text-2xl lg:text-3xl font-bold text-white mb-1 md:mb-2 leading-tight tracking-tight drop-shadow-lg font-serif">
-          {title}
-        </h2>
-        <p className="text-xs md:text-sm text-white/90 font-medium drop-shadow-md max-w-xs leading-relaxed mb-3 md:mb-4">
-          {subtitle}
-        </p>
+        {/* Text Section */}
+        <div 
+          className={cn(
+            "flex flex-col w-full",
+            isRenter 
+              ? "items-center text-center justify-between min-h-px min-w-px px-[10px] py-[30px]" 
+              : "gap-[10px]",
+            isLandlord && "items-start pl-[10px] pr-[180px]",
+            isRealtor && "items-end pr-[10px] pl-[180px] text-right"
+          )}
+          style={isRenter ? { flex: '1 0 0' } : undefined}
+        >
+          <h2 
+            className="leading-tight tracking-tight w-full"
+            style={{ 
+              fontFamily: landingTokens.typography.persona.title.family,
+              fontWeight: landingTokens.typography.persona.title.weight,
+              fontSize: landingTokens.typography.persona.title.size,
+              color: titleColor,
+              ...textShadowStyle
+            }}
+          >
+            {title}
+          </h2>
+          
+          <p 
+            className="leading-relaxed w-full"
+            style={{ 
+              fontFamily: landingTokens.typography.persona.subtitle.family,
+              fontWeight: isRenter ? 500 : landingTokens.typography.persona.subtitle.weight,
+              fontSize: landingTokens.typography.persona.subtitle.size,
+              color: subtitleColor,
+              ...subtitleShadowStyle
+            }}
+          >
+            {subtitle}
+          </p>
+        </div>
+
+        {/* Button */}
         <motion.button
-          className="px-4 py-2 md:px-5 md:py-2.5 rounded-full font-bold text-xs tracking-wide uppercase bg-white text-black shadow-xl hover:bg-neutral-100 transition-colors"
-          whileHover={{ scale: 1.05, y: -2 }}
-          whileTap={{ scale: 0.95 }}
+          className="px-[20px] py-[10px] rounded-[10px] border transition-all shrink-0"
+          style={{ 
+            fontFamily: landingTokens.typography.button.family,
+            fontWeight: landingTokens.typography.button.weight,
+            fontSize: landingTokens.typography.button.size,
+            backgroundColor: buttonBg,
+            color: buttonText,
+            borderColor: isRenter ? landingTokens.colors.coral.light : 'rgba(118,176,197,0.93)',
+            boxShadow: isRenter 
+              ? '0px 0px 23px 0px #437c97' 
+              : '0px 0px 23px 0px rgba(227,171,163,0.65)'
+          }}
+          whileHover={{ scale: 1.02 }}
+          whileTap={{ scale: 0.98 }}
         >
           {cta}
         </motion.button>

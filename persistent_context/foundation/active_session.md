@@ -1,138 +1,60 @@
-**Session Start**: 2025-12-17 14:00 UTC+2  
-**Previous Session**: 2025-12-16 (Factual Validation + Memory Graph Creation)  
-**Current Mode**: IMPLEMENT → Investor Deck Narrative Finalization
-**Latest Checkpoint**: CHK_2025_006
+**Session Start**: 2026-01-01 14:00 UTC+2  
+**Previous Session**: 2025-12-17 (Investor Deck Narrative)  
+**Current Mode**: IMPLEMENT → Landing Page Refinement
+**Latest Checkpoint**: CHK_2026_001
 
 ---
 
 ## Session Summary
 
-**Strategic Branding Phase**: ✅ **COMPLETE** - Comprehensive brand positioning, messaging architecture, voice, and competitive strategy established
+**Landing Page Implementation**: 🔄 **IN PROGRESS** - Foundation laid, waiting for Figma design refinement
 
 ### Major Accomplishments:
-- ✅ **Block 4 - Positioning Statement**: Complete Hebrew + English brand positioning with interchangeable components
-- ✅ **Block 5 - Message Pillars**: Fairness, Transparency, Peace of Mind hierarchy with trust as emergent property
-- ✅ **Block 6 - Voice Architecture**: Direct → Transparent → Caring behavioral sequence with tone adjustments by audience
-- ✅ **Block 7 - Brand Tagline**: "למצוא דירה, לעשות ממנה בית" / "Find an apartment, make it a Home."
-- ✅ **Block 8 - Competitive Messaging**: Values-based self-expression framework with ethical boundaries
-- ✅ **Touchpoint Mapping**: Message pillar deployment across user journey
-- ✅ **Language Guidelines**: "We Love" / "We Avoid" lists with nuanced usage rules
-- ✅ **Strategic Documentation**: Complete synthesis document for implementation
+- ✅ **Figma Design Implementation**: Refactored Landing Page to match specific design specs.
+    - **Header**: Gradient background, 3-column layout, flag stack language toggle.
+    - **Trifecta Hero**: Variant-based flex layouts for Landlord/Renter/Realtor.
+    - **Footer**: Vertical "About" section with clean white background.
+- ✅ **Code Cleanup**: Removed dead code (`DesktopSplit`, `MobileStack`) and JS-based responsive hacks.
+- ✅ **Design System**: Created `landing-tokens.ts` and integrated Miriam Libre font.
+- ✅ **Trifecta Hero Architecture**: Implemented split-screen (desktop) / stack (mobile) layout for Landlord/Realtor/Renter personas.
+- ✅ **Golden Ratio Integration**: Applied φ (1.618) principles to layout proportions and text positioning.
+- ✅ **Component Library**:
+    - `Header`: Static white header with logo and inline language toggle.
+    - `PersonaCard`: Cinematic background images with hover states and golden ratio gradients.
+    - `Footer`: Clean simple footer with bilingual support.
+- ✅ **Bilingual Support**: Full Hebrew (RTL) / English (LTR) toggling via `LanguageStore`.
 
-### Investor Deck Narrative (December 9-17, 2025):
-- ✅ **Hero Slide**: LOCKED - "למצוא דירה, לעשות ממנה בית" / "Find an apartment, make it a Home." (D3 warm)
-- ✅ **Problem Slide**: LOCKED - Maya persona introduction (D3 emotional) — **FACTUAL REFRAME COMPLETE**
-- ✅ **Solution Slide**: LOCKED - "We Built What Should Have Existed" (D1+D3 hybrid)
-- ✅ **Market Slide**: LOCKED - 830K households, ₪46B TAM, 400K transactions/year (D1+D3 hybrid)
-- ✅ **Competitors Slide**: LOCKED - "$1B Platform. 1.8 Stars." opportunity framing (D1)
-- ✅ **Business Model Slide**: LOCKED - "Pick Any Price. Everyone Wins." (D1+D3 hybrid)
-- ✅ **Why Now Slide**: LOCKED - "Two Years of Stagnation. A Generation Waking Up." (D2+D3 hybrid)
-- ✅ **Vision Slide**: LOCKED - "Rebuilding Rental Infrastructure for the Next Generation" (D2+D3 hybrid)
-- ⏳ **Traction Slide**: BLOCKED - Needs user input on MVP status, waitlist, LOIs
-- ⏳ **Projections Slide**: BLOCKED - Needs recalculation for subscription model
-- ⏳ **The Ask Slide**: BLOCKED - Needs user input on funding amount, use of funds
-
-### December 17, 2025 Session Accomplishments:
-- ✅ **Narrative Reconstruction**: Applied MCP tools (books, sequential thinking) to refine full deck narrative
-- ✅ **Book Foundations**: Synthesized Ariely (anchoring), Berger (practical value), Nahai (loss aversion), Brunson (epiphany bridge), Duarte (story pulse)
-- ✅ **Business Model Reframe**: "Pick Any Price" framework showing win-win at any pricing scenario (₪1.5K/₪3.5K/₪6K)
-- ✅ **"Technically illegal" callout**: Realtor fee framing locked
-- ✅ **Israeli Market Crisis Research**: Hebrew-source research on stagnation, myth-breaking, rental paradox
-- ✅ **Why Now Thesis**: "הנדל"ן בארץ תמיד רק עולה" myth cracking, generational shift emphasis
-- ✅ **Maya Persona Update**: Strategic characterization (thin redhead influencer for unnamed marketplace platform)
-- ✅ **Maya Payoff**: Option A (subtle) locked - "Even the people who sell the old system won't use it"
-- ✅ **Final Deck Files**: Output to `/decks/final-deck/` (6 slides + overview + persona)
-
-### Factual Validation Complete (December 16, 2025):
-- ✅ Verified data identified and mapped to slides
-- ✅ Unsourced claims dropped from deck factual basis
-- ✅ Memory graph entities created for all 11 slides
-- ✅ Business model updated: 2% commission → landlord yearly subscription
-- ⚠️ Problem Slide claims need reframing to verified data
-- ⚠️ Projections need recalculation for new subscription model
-
-### Strategic Outputs:
-- **Brand Documents**: 9 comprehensive branding documents created
-- **Strategic Decisions**: 5 major frameworks approved (positioning, pillars, voice, tagline, competitive)
-- **Implementation Ready**: All messaging architecture ready for visual identity layer
-- **Ethical Framework**: Complete competitive messaging boundaries established
-- **Voice Examples**: 15+ ready-to-use messaging examples across contexts
-- **Audience Segmentation**: Tailored tone guidelines for renters, roommates, landlords
+### Current State (Post-Refinement):
+- **Visuals**: Matches Figma design (Header gradient, specific card text layouts, white footer).
+- **Responsive**: CSS-based flexbox (no JS listeners).
+- **Codebase**: Cleaned of unused components and deprecated logic.
 
 ---
 
 ## Current Focus
 
-**Current Phase**: Strategic Branding ✅ COMPLETE
+**Current Phase**: IMPLEMENT - Landing Page Refinement
 
 **What Was Established**:
-1. ✅ **Brand Positioning**: Trust infrastructure reforming broken rental market
-2. ✅ **Message Pillars**: Fairness → Transparency → Peace of Mind → Trust (emergent)
-3. ✅ **Voice Sequence**: Direct → Transparent → Caring (behavioral, not static)
-4. ✅ **Tagline**: "למצוא דירה ולעשות ממנה בית" (Find apartment, make it home)
-5. ✅ **Competitive Strategy**: Values-based self-expression (no attacks)
-6. ✅ **Language Guidelines**: Complete "Love/Avoid" lists with usage nuances
-7. ✅ **Audience Tones**: Customized emphasis for renters, roommates, landlords
+1. ✅ **Core Layout**: "Ecosystem View" (Desktop) vs "Power Stack" (Mobile).
+2. ✅ **Navigation**: Minimalist header + footer.
+3. ✅ **Visual Language**: Cinematic imagery, serif typography (Playfair Display).
 
-**Current Phase**: 🔄 **Visual Identity & Graphic Design** (Block 9 IN PROGRESS)
-
-**Progress**:
-- ✅ Color Psychology Research: 60-minute evidence-based analysis complete
-- ✅ Color Palette: Finalized (Warm Peach + Ocean direction)
-  - Primary: `#E3ABA3` (Peach Rose)
-  - Secondary: `#76B0C5` (Ocean Breeze)
-  - Whites: `#F6E3D8` (Peach Whip)
-  - Accent: `#437C97` (Deep Aqua)
-- ✅ Typography System: Finalized (Three-font hierarchy)
-  - Display: **Suez One** (Serif, Hebrew calligraphic)
-  - Body: **Assistant** (Humanist Sans, 6-8 weights)
-  - System: **Miriam Libre** (Geometric Sans, technical)
-- ✅ Graphic Styling Exploration: Complete (3 implementations developed)
-  - **Implementation 1**: Authentic Human-Centered (RECOMMENDED PRIMARY)
-  - **Implementation 2**: Warm Systematic (DEPRIORITIZED)
-  - **Implementation 3**: Friendly Transparent (TEST RECOMMENDED)
-  - Strategic Recommendation: Implementation 1 + selective Implementation 3 warmth injection
-  - Memory Graph: 4 entities created with 7 relationships + 5 observations
-- ✅ Photography Language: Complete (3 hero apartments, JSON workflow)
-- ⏳ Graphic Language: NEXT SESSION (icons, illustration, graphic elements)
-- ⏳ Design Brief: Pending
-- ⏳ Mood Board: Pending
-- ⏳ Accessibility Audit: Pending
-
-**Active Document**: `/persistent_context/checkpoints/checkpoint_CHK_2025_005.md`
-
-**Memory Graph**: 16+ entities with 25+ observations (searchable via mcp4_search_entities)
-
-### Memory Graph Slide Entities (Created Dec 16, 2025):
-| Entity UUID | Slide | Status |
-|-------------|-------|--------|
-| `nester-deck-narrative-hero-001` | Hero | LOCKED |
-| `nester-deck-narrative-problem-001` | Problem | LOCKED (needs factual update) |
-| `nester-deck-narrative-solution-001` | Solution | LOCKED (benchmarks only) |
-| `nester-deck-slide-market-001` | Market | PENDING (verified ready) |
-| `nester-deck-slide-competitors-001` | Competitors | PENDING (verified ready) |
-| `nester-deck-slide-business-model-001` | Business Model | DRAFT (verified ready) |
-| `nester-deck-slide-traction-001` | Traction | PENDING (needs user input) |
-| `nester-deck-slide-projections-001` | Projections | PENDING (needs recalc) |
-| `nester-deck-slide-why-now-001` | Why Now | PENDING (verified ready) |
-| `nester-deck-slide-the-ask-001` | The Ask | PENDING (needs user input) |
-| `nester-deck-narrative-vision-001` | Vision | LOCKED |
-| `nester-deck-direction-strategy-001` | Strategy | APPROVED |
+**Next Steps (New Session)**:
+- 🔄 Refine layouts matches new Figma design specs.
+- 🔄 fine-tune animations and transitions.
+- 🔄 Ensure strict adherence to Golden Ratio in all viewports.
 
 ---
 
 ## Session Context
 
 ### What We're Building
-**Product**: Nester (formerly RentHunt) - Trust infrastructure platform reforming Israel's rental market
-
-**Brand Positioning**: Two-sided marketplace that protects renters while serving all parties through fairness, transparency, and full-service support
-
-**Current Phase**: Strategic branding complete - messaging architecture established, ready for visual identity implementation
-
-**Tagline**: "למצוא דירה, לעשות ממנה בית" / "Find an apartment, make it a Home."
+**Product**: Nester Landing Page
+**Goal**: Convert Landlords, Realtors, and Renters via distinct funnels.
 
 ---
+
 
 ## Recent Work Summary (Current Branding Session)
 
