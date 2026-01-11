@@ -28,41 +28,41 @@ export const PersonaCard = ({
   const isRealtor = variant === 'realtor';
 
   const buttonBg = isRenter 
-    ? landingTokens.colors.coral.dark 
-    : landingTokens.colors.teal.dark;
+    ? landingTokens.colors.renter.buttonBg
+    : landingTokens.colors.teal.button;
     
   const buttonText = isRenter 
-    ? landingTokens.colors.coral.light 
-    : 'white';
+    ? landingTokens.colors.renter.buttonText
+    : landingTokens.colors.text.white;
 
-  const titleColor = landingTokens.colors.coral.cream;
-  const subtitleColor = landingTokens.colors.coral.dark;
+  const buttonBorder = isRenter
+    ? landingTokens.colors.renter.buttonBorder
+    : landingTokens.colors.teal.buttonBorder;
+
+  const titleColor = landingTokens.colors.text.white;
+  const subtitleColor = landingTokens.colors.text.tealPrimary;
+
+  const titleWeight = isRenter ? landingTokens.typography.persona.title.weightExtraBold : landingTokens.typography.persona.title.weightBlack;
+  const subtitleWeight = isRenter ? landingTokens.typography.persona.subtitle.weightMedium : landingTokens.typography.persona.subtitle.weightRegular;
 
   const textShadowStyle = {
     textShadow: isRenter 
-      ? '0px 0px 6px #664944'
-      : '0px 0px 13px #664944'
+      ? `0 0 0.375rem ${landingTokens.colors.shadow.titleDark}`
+      : `0 0 0.8125rem ${landingTokens.colors.shadow.titleDark}`
   };
 
   const subtitleShadowStyle = {
     textShadow: isRenter
-      ? '0px 0px 6px #e3aba3'
-      : '0px 0px 4px #437c97'
+      ? `0 0 0.375rem ${landingTokens.colors.shadow.subtitleLight}`
+      : `0 0 0.25rem ${landingTokens.colors.shadow.subtitleMedium}`
   };
-
-  // Figma padding specs per variant
-  const cardPadding = isRenter 
-    ? 'px-[10px] py-0' 
-    : 'pt-[90px] pb-0 px-[10px]';
 
   return (
     <div 
       className={cn(
-        "relative w-full h-full min-h-px min-w-px overflow-hidden cursor-pointer group flex flex-col items-start justify-end",
-        cardPadding,
+        "relative w-full h-full overflow-hidden cursor-pointer group",
         className
       )}
-      style={{ flex: '1 0 0' }}
       onClick={onClick}
     >
       {/* Background Images */}
@@ -77,76 +77,148 @@ export const PersonaCard = ({
         className="absolute inset-0 w-full h-full object-cover object-center opacity-0 transition-opacity duration-700 ease-in-out group-hover:opacity-100 pointer-events-none"
       />
       
-      {/* Content Layout - Different structure per variant */}
-      <div 
-        className={cn(
-          "relative z-20 flex flex-col min-h-px min-w-px w-full",
-          isRenter 
-            ? "items-center justify-between pt-[20px] pb-[50px]" 
-            : "gap-[30px] justify-end py-[40px]",
-          isLandlord && "items-start pl-[10px]",
-          isRealtor && "items-end pr-[10px]"
-        )}
-        style={{ flex: '1 0 0' }}
-      >
-        {/* Text Section */}
+      {/* Content Layout - Golden Ratio Structure */}
+      <div className="absolute inset-0 z-20 flex flex-col">
+        {/* Spacer: 61.8% of height (golden ratio B) */}
+        <div style={{ flex: '1.618 0 0' }} />
+        
+        {/* Content Area: 38.2% of height (golden ratio C) */}
         <div 
           className={cn(
             "flex flex-col w-full",
             isRenter 
-              ? "items-center text-center justify-between min-h-px min-w-px px-[10px] py-[30px]" 
-              : "gap-[10px]",
-            isLandlord && "items-start pl-[10px] pr-[180px]",
-            isRealtor && "items-end pr-[10px] pl-[180px] text-right"
+              ? "items-center justify-between" 
+              : "justify-end",
+            isLandlord && "items-start",
+            isRealtor && "items-end"
           )}
-          style={isRenter ? { flex: '1 0 0' } : undefined}
-        >
-          <h2 
-            className="leading-tight tracking-tight w-full"
-            style={{ 
-              fontFamily: landingTokens.typography.persona.title.family,
-              fontWeight: landingTokens.typography.persona.title.weight,
-              fontSize: landingTokens.typography.persona.title.size,
-              color: titleColor,
-              ...textShadowStyle
-            }}
-          >
-            {title}
-          </h2>
-          
-          <p 
-            className="leading-relaxed w-full"
-            style={{ 
-              fontFamily: landingTokens.typography.persona.subtitle.family,
-              fontWeight: isRenter ? 500 : landingTokens.typography.persona.subtitle.weight,
-              fontSize: landingTokens.typography.persona.subtitle.size,
-              color: subtitleColor,
-              ...subtitleShadowStyle
-            }}
-          >
-            {subtitle}
-          </p>
-        </div>
-
-        {/* Button */}
-        <motion.button
-          className="px-[20px] py-[10px] rounded-[10px] border transition-all shrink-0"
           style={{ 
-            fontFamily: landingTokens.typography.button.family,
-            fontWeight: landingTokens.typography.button.weight,
-            fontSize: landingTokens.typography.button.size,
-            backgroundColor: buttonBg,
-            color: buttonText,
-            borderColor: isRenter ? landingTokens.colors.coral.light : 'rgba(118,176,197,0.93)',
-            boxShadow: isRenter 
-              ? '0px 0px 23px 0px #437c97' 
-              : '0px 0px 23px 0px rgba(227,171,163,0.65)'
+            flex: '1 0 0',
+            padding: isRenter 
+              ? `${landingTokens.spacing.persona.renterPaddingTop} 0 ${landingTokens.spacing.persona.renterPaddingBottom} 0`
+              : `0 0 ${landingTokens.spacing.persona.contentPaddingY} 0`,
           }}
-          whileHover={{ scale: 1.02 }}
-          whileTap={{ scale: 0.98 }}
         >
-          {cta}
-        </motion.button>
+          {isRenter ? (
+            <>
+              {/* Renter Top: Title */}
+              <div className="w-full text-center px-[0.625rem]">
+                <h2 
+                  className="leading-tight tracking-tight w-full"
+                  style={{ 
+                    fontFamily: landingTokens.typography.persona.title.family,
+                    fontWeight: titleWeight,
+                    fontSize: landingTokens.typography.persona.title.size,
+                    color: titleColor,
+                    ...textShadowStyle
+                  }}
+                >
+                  {title}
+                </h2>
+              </div>
+
+              {/* Renter Bottom: Subtitle + Button */}
+              <div 
+                className="flex flex-col items-center w-full px-[0.625rem]" 
+                style={{ gap: landingTokens.spacing.persona.contentGap }}
+              >
+                <p 
+                  className="leading-relaxed w-full text-center"
+                  style={{ 
+                    fontFamily: landingTokens.typography.persona.subtitle.family,
+                    fontWeight: subtitleWeight,
+                    fontSize: landingTokens.typography.persona.subtitle.size,
+                    color: subtitleColor,
+                    ...subtitleShadowStyle
+                  }}
+                >
+                  {subtitle}
+                </p>
+                <motion.button
+                  className="border transition-all shrink-0"
+                  style={{ 
+                    fontFamily: landingTokens.typography.button.family,
+                    fontWeight: landingTokens.typography.button.weight,
+                    fontSize: landingTokens.typography.button.size,
+                    padding: `${landingTokens.spacing.button.paddingY} ${landingTokens.spacing.button.paddingX}`,
+                    borderRadius: landingTokens.spacing.button.borderRadius,
+                    backgroundColor: buttonBg,
+                    color: buttonText,
+                    borderColor: buttonBorder,
+                    boxShadow: `inset 0 0 1.4375rem 0 ${landingTokens.colors.shadow.buttonInset}`
+                  }}
+                  whileHover={{ scale: 1.02 }}
+                  whileTap={{ scale: 0.98 }}
+                >
+                  {cta}
+                </motion.button>
+              </div>
+            </>
+          ) : (
+            <>
+              {/* Landlord/Realtor: Bottom Stack */}
+              <div 
+                className={cn(
+                  "flex flex-col w-full",
+                  isLandlord ? "items-start" : "items-end text-right"
+                )}
+                style={{
+                  gap: landingTokens.spacing.persona.textGap,
+                  padding: `0 ${isRealtor ? landingTokens.spacing.persona.paddingX : '0'} 0 ${isLandlord ? landingTokens.spacing.persona.paddingX : '0'}`,
+                  paddingRight: isLandlord ? landingTokens.spacing.persona.textPaddingX : undefined,
+                  paddingLeft: isRealtor ? landingTokens.spacing.persona.textPaddingX : undefined,
+                  marginBottom: landingTokens.spacing.persona.contentGap
+                }}
+              >
+                <h2 
+                  className="leading-tight tracking-tight w-full"
+                  style={{ 
+                    fontFamily: landingTokens.typography.persona.title.family,
+                    fontWeight: titleWeight,
+                    fontSize: landingTokens.typography.persona.title.size,
+                    color: titleColor,
+                    ...textShadowStyle
+                  }}
+                >
+                  {title}
+                </h2>
+                
+                <p 
+                  className="leading-relaxed w-full"
+                  style={{ 
+                    fontFamily: landingTokens.typography.persona.subtitle.family,
+                    fontWeight: subtitleWeight,
+                    fontSize: landingTokens.typography.persona.subtitle.size,
+                    color: subtitleColor,
+                    ...subtitleShadowStyle
+                  }}
+                >
+                  {subtitle}
+                </p>
+              </div>
+
+              <motion.button
+                className="border transition-all shrink-0"
+                style={{ 
+                  fontFamily: landingTokens.typography.button.family,
+                  fontWeight: landingTokens.typography.button.weight,
+                  fontSize: landingTokens.typography.button.size,
+                  padding: `${landingTokens.spacing.button.paddingY} ${landingTokens.spacing.button.paddingX}`,
+                  borderRadius: landingTokens.spacing.button.borderRadius,
+                  backgroundColor: buttonBg,
+                  color: buttonText,
+                  borderColor: buttonBorder,
+                  boxShadow: `inset 0 0 1.4375rem 0 ${landingTokens.colors.shadow.buttonInset}`,
+                  margin: `0 ${landingTokens.spacing.persona.paddingX}`
+                }}
+                whileHover={{ scale: 1.02 }}
+                whileTap={{ scale: 0.98 }}
+              >
+                {cta}
+              </motion.button>
+            </>
+          )}
+        </div>
       </div>
     </div>
   );

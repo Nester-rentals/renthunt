@@ -1,49 +1,59 @@
-**Session Start**: 2026-01-01 14:00 UTC+2  
-**Previous Session**: 2025-12-17 (Investor Deck Narrative)  
-**Current Mode**: IMPLEMENT → Landing Page Refinement
-**Latest Checkpoint**: CHK_2026_001
+**Session Start**: 2026-01-09 09:45 UTC+2
+**Previous Session**: 2026-01-07 (Landing Page Scroll-Snap Implementation)
+**Current Mode**: IMPLEMENT → Landing Page Final Refinement (COMPLETE)
+**Latest Checkpoint**: CHK_2026_003
 
 ---
 
 ## Session Summary
 
-**Landing Page Implementation**: 🔄 **IN PROGRESS** - Foundation laid, waiting for Figma design refinement
+**Landing Page Implementation**: ✅ **COMPLETE** - All refinements applied: rem conversion, Figma color sync, spacing optimization, golden ratio positioning
 
-### Major Accomplishments:
-- ✅ **Figma Design Implementation**: Refactored Landing Page to match specific design specs.
-    - **Header**: Gradient background, 3-column layout, flag stack language toggle.
-    - **Trifecta Hero**: Variant-based flex layouts for Landlord/Renter/Realtor.
-    - **Footer**: Vertical "About" section with clean white background.
-- ✅ **Code Cleanup**: Removed dead code (`DesktopSplit`, `MobileStack`) and JS-based responsive hacks.
-- ✅ **Design System**: Created `landing-tokens.ts` and integrated Miriam Libre font.
-- ✅ **Trifecta Hero Architecture**: Implemented split-screen (desktop) / stack (mobile) layout for Landlord/Realtor/Renter personas.
-- ✅ **Golden Ratio Integration**: Applied φ (1.618) principles to layout proportions and text positioning.
-- ✅ **Component Library**:
-    - `Header`: Static white header with logo and inline language toggle.
-    - `PersonaCard`: Cinematic background images with hover states and golden ratio gradients.
-    - `Footer`: Clean simple footer with bilingual support.
-- ✅ **Bilingual Support**: Full Hebrew (RTL) / English (LTR) toggling via `LanguageStore`.
+### Major Accomplishments (Current Session - CHK_2026_003):
+- ✅ **Design Tokens Overhaul**: 100% px→rem conversion (16px = 1rem baseline)
+- ✅ **Figma Color Sync**: Fresh design context applied (blue/teal spectrum)
+- ✅ **Header Height Reduction**: Padding-bottom 57% reduction (35px → 15px)
+- ✅ **Personas Viewport Fill**: Added `min-h-screen` for 100vh scroll-snap behavior
+- ✅ **Internal Spacing Refinement**: Content gap 33% reduction (30px → 20px)
+- ✅ **Scroll Animation Fix**: Listener attached to scrollContainerRef (not window)
+- ✅ **Golden Ratio Positioning**: 61.8% spacer / 38.2% content structure
+- ✅ **Color Corrections**: Title white, subtitle teal, tagline teal (from Figma)
+- ✅ **Spacing Optimization**: All gaps/padding reduced for tighter, professional feel
+- ✅ **Build Successful**: 0 TypeScript errors, 517.60 kB bundle
 
-### Current State (Post-Refinement):
-- **Visuals**: Matches Figma design (Header gradient, specific card text layouts, white footer).
-- **Responsive**: CSS-based flexbox (no JS listeners).
-- **Codebase**: Cleaned of unused components and deprecated logic.
+### Current Implementation State:
+- **Scroll Behavior**: Snap-scroll working correctly, personas fill 100vh when snapped
+- **Header Animation**: Hides on scroll DOWN, reveals on scroll UP (listener on scroll container)
+- **Layout Detection**: CSS orientation media queries (landscape/portrait)
+- **Spacing**: All rem-based, systematically refined for professional tightness
+- **Colors**: Synced with Figma (blue/teal spectrum)
+- **Golden Ratio**: Text positioned at 61.8% mark from top
+- **Status**: ✅ COMPLETE - Ready for persona wizard refinement
+
+### Files Modified (Current Session - CHK_2026_003):
+- `landing-tokens.ts`: Complete overhaul (px→rem, Figma colors, spacing refinements)
+- `Header.tsx`: Height reduction, color updates, tagline margin removal
+- `TrifectaHero.tsx`: min-h-screen for viewport fill
+- `PersonaCard.tsx`: Golden ratio structure, spacing refinements, color updates
+- `Footer.tsx`: rem conversion, color updates
+- `LanguageToggle.tsx`: rem conversion, import fix
+- `LandingPage.tsx`: Scroll listener fix (scrollContainerRef)
 
 ---
 
-## Current Focus
+## Previous Session Accomplishments (2026-01-05)
 
-**Current Phase**: IMPLEMENT - Landing Page Refinement
+### Figma Desktop Flex Layout Refinement:
+- ✅ **LandingPage**: `flex flex-col items-center justify-between h-screen`
+- ✅ **TrifectaHero**: `flex: 1 0 0` (fills remaining space), removed marginTop/fixed height
+- ✅ **PersonaCard**: Variant-based flex specs (Landlord/Realtor: pt-90px, gap-30px; Renter: justify-between)
+- ✅ **Title Casing**: Removed uppercase from PersonaCard titles
 
-**What Was Established**:
-1. ✅ **Core Layout**: "Ecosystem View" (Desktop) vs "Power Stack" (Mobile).
-2. ✅ **Navigation**: Minimalist header + footer.
-3. ✅ **Visual Language**: Cinematic imagery, serif typography (Playfair Display).
-
-**Next Steps (New Session)**:
-- 🔄 Refine layouts matches new Figma design specs.
-- 🔄 fine-tune animations and transitions.
-- 🔄 Ensure strict adherence to Golden Ratio in all viewports.
+### Earlier Work (2026-01-01):
+- ✅ **Figma Design Implementation**: Header gradient, Trifecta Hero variants, white footer
+- ✅ **Code Cleanup**: Removed dead code (DesktopSplit, MobileStack), JS-responsive hacks
+- ✅ **Design System**: `landing-tokens.ts`, Miriam Libre font
+- ✅ **Bilingual Support**: Hebrew (RTL) / English (LTR) toggling via LanguageStore
 
 ---
 

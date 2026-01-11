@@ -12,11 +12,14 @@ export const TrifectaHero = forwardRef<HTMLElement>((_, ref) => {
   return (
     <section 
       ref={ref}
-      className="w-full h-screen flex flex-col md:flex-row items-center justify-between min-h-screen"
-      style={{ scrollSnapAlign: 'start' }}
+      className="w-full min-h-screen flex portrait:flex-col landscape:flex-row items-stretch justify-between"
+      style={{ 
+        scrollSnapAlign: 'start',
+        flex: '1 0 0'
+      }}
     >
-      {/* Landlord - Desktop: 1st, Mobile: 2nd */}
-      <div className="h-full w-full md:w-auto order-2 md:order-1" style={{ flex: '1 0 0' }}>
+      {/* Landlord - Landscape: 1st, Portrait: 2nd */}
+      <div className="w-full landscape:w-auto portrait:order-2 landscape:order-1" style={{ flex: '1 0 0', minHeight: 0 }}>
         <PersonaCard
           variant="landlord"
           title={content.landlord.title}
@@ -28,8 +31,8 @@ export const TrifectaHero = forwardRef<HTMLElement>((_, ref) => {
         />
       </div>
 
-      {/* Renter - Desktop: 2nd, Mobile: 1st */}
-      <div className="h-full w-full md:w-auto order-1 md:order-2" style={{ flex: '1 0 0' }}>
+      {/* Renter - Landscape: 2nd, Portrait: 1st */}
+      <div className="w-full landscape:w-auto portrait:order-1 landscape:order-2" style={{ flex: '1 0 0', minHeight: 0 }}>
         <PersonaCard
           variant="renter"
           title={content.renter.title}
@@ -41,8 +44,8 @@ export const TrifectaHero = forwardRef<HTMLElement>((_, ref) => {
         />
       </div>
 
-      {/* Realtor - Desktop: 3rd, Mobile: 3rd */}
-      <div className="h-full w-full md:w-auto order-3 md:order-3" style={{ flex: '1 0 0' }}>
+      {/* Realtor - Landscape: 3rd, Portrait: 3rd */}
+      <div className="w-full landscape:w-auto portrait:order-3 landscape:order-3" style={{ flex: '1 0 0', minHeight: 0 }}>
         <PersonaCard
           variant="realtor"
           title={content.realtor.title}

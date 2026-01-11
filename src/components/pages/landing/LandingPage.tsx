@@ -7,7 +7,9 @@ import { useEffect, useRef, useState } from 'react';
 export const LandingPage = () => {
   const { direction } = useLanguageStore();
   const [headerHidden, setHeaderHidden] = useState(false);
+  const [lastScrollY, setLastScrollY] = useState(0);
   const personasRef = useRef<HTMLElement>(null);
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     document.documentElement.dir = direction;
@@ -15,26 +17,31 @@ export const LandingPage = () => {
   }, [direction]);
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const entry = entries[0];
-        if (entry) {
-          setHeaderHidden(entry.intersectionRatio > 0.95);
-        }
-      },
-      { threshold: [0, 0.5, 0.95, 1] }
-    );
-    
-    if (personasRef.current) {
-      observer.observe(personasRef.current);
-    }
-    
-    return () => observer.disconnect();
-  }, []);
+    const scrollContainer = scrollContainerRef.current;
+    if (!scrollContainer) return;
+
+    const handleScroll = () => {
+      const currentScrollY = scrollContainer.scrollTop;
+      
+      if (currentScrollY > lastScrollY && currentScrollY > 100) {
+        // Scrolling DOWN and past threshold → hide header
+        setHeaderHidden(true);
+      } else if (currentScrollY < lastScrollY) {
+        // Scrolling UP → reveal header
+        setHeaderHidden(false);
+      }
+      
+      setLastScrollY(currentScrollY);
+    };
+
+    scrollContainer.addEventListener('scroll', handleScroll, { passive: true });
+    return () => scrollContainer.removeEventListener('scroll', handleScroll);
+  }, [lastScrollY]);
 
   return (
     <div 
-      className="h-screen bg-white font-sans overflow-y-scroll"
+      ref={scrollContainerRef}
+      className="h-screen bg-white font-sans flex flex-col overflow-y-scroll"
       style={{ scrollSnapType: 'y mandatory' }}
     >
       <Header hidden={headerHidden} />

@@ -8,8 +8,12 @@ export const Footer = () => {
 
   return (
     <footer 
-      className="w-full bg-white px-[20px] md:px-[70px] py-[30px] pb-[40px] flex flex-col items-start gap-[20px]"
-      style={{ scrollSnapAlign: 'start' }}
+      className="w-full bg-white flex flex-col items-start shrink-0"
+      style={{ 
+        scrollSnapAlign: 'start',
+        padding: `${landingTokens.spacing.footer.paddingTop} 0 ${landingTokens.spacing.footer.paddingBottom} ${landingTokens.spacing.footer.paddingLeft}`,
+        gap: landingTokens.spacing.footer.gap
+      }}
     >
       {/* Heading */}
       <h2 
@@ -18,7 +22,7 @@ export const Footer = () => {
           fontFamily: landingTokens.typography.footer.heading.family,
           fontWeight: landingTokens.typography.footer.heading.weight,
           fontSize: landingTokens.typography.footer.heading.size,
-          color: landingTokens.colors.slate
+          color: landingTokens.colors.text.slate
         }}
       >
         {content.about}
@@ -26,8 +30,11 @@ export const Footer = () => {
 
       {/* Divider */}
       <div 
-        className="h-[2px] w-[211px]"
-        style={{ backgroundColor: landingTokens.colors.coral.dark }}
+        style={{ 
+          height: '0.125rem',
+          width: '13.1875rem',
+          backgroundColor: landingTokens.colors.text.tealPrimary
+        }}
       />
 
       {/* Links */}
@@ -39,7 +46,7 @@ export const Footer = () => {
             fontFamily: landingTokens.typography.footer.link.family,
             fontWeight: landingTokens.typography.footer.link.weight,
             fontSize: landingTokens.typography.footer.link.size,
-            color: landingTokens.colors.slate
+            color: landingTokens.colors.text.slate
           }}
         >
           {content.whoWeAre}
@@ -51,7 +58,7 @@ export const Footer = () => {
             fontFamily: landingTokens.typography.footer.link.family,
             fontWeight: landingTokens.typography.footer.link.weight,
             fontSize: landingTokens.typography.footer.link.size,
-            color: landingTokens.colors.slate
+            color: landingTokens.colors.text.slate
           }}
         >
           {content.whatWeDo}
