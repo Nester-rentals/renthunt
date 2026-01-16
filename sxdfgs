@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "jina-mcp-server": {
+      "url": "https://mcp.jina.ai/v1",
+      "headers": {
+        "Authorization": "Bearer jina_737ad767e34f4a51a5c069324b1ed242SN4gZgwqkuB4wC--bWfx784fb5Zj"
+      }
+    }
+  }
+}
