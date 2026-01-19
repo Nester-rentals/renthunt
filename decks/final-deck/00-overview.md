@@ -1,8 +1,8 @@
 # Nester Investor Deck — Final Narrative Overview
 
-**Version**: 2.0  
+**Version**: 3.0  
 **Date**: 2026-01-19  
-**Status**: 8/11 original slides LOCKED + 5 new operational slides DRAFTED
+**Status**: 10-slide pitch deck (5 LOCKED + 5 DRAFTED)
 
 ---
 
@@ -42,36 +42,29 @@ Thin, red-haired, 27-year-old influencer who presents commercials for a *certain
 
 ---
 
-## Slide Status
+## Slide Status — 10-Slide Pitch Deck
 
-### Original Narrative Slides (01-05)
+| # | File | Slide | Headline | Status |
+|---|------|-------|----------|--------|
+| 01 | `01-problem.md` | Problem | "Finding Home Shouldn't Feel Like This" | ✅ LOCKED |
+| 02 | `02-trust-chain.md` | Trust Chain (Solution) | *"אין קסמים. יש מכונה."* | 📝 DRAFTED |
+| 03 | `03-business-model.md` | Business Model | "Pick Any Price. Everyone Wins." | ✅ LOCKED |
+| 04 | `04-who-does-what.md` | Who Does What | *"מי אחראי על מה. בדיוק."* | 📝 DRAFTED |
+| 05 | `05-competitors.md` | Competitors | "$1B Platform. 1.8 Stars." | ✅ LOCKED |
+| 06 | `06-why-they-cant-copy.md` | Why They Can't Copy | *"הם מגנים עליהם. אנחנו מגנים על הקשר."* | 📝 DRAFTED |
+| 07 | `07-what-compounds.md` | What Compounds (Moat) | *"כל עסקה משפרת את הבאה."* | 📝 DRAFTED |
+| 08 | `08-market.md` | Market | *(830K households, ₪46B TAM)* | ✅ LOCKED |
+| 09 | `09-relationship-onboarding.md` | GTM | *"לא מתחילים מאפס."* | 📝 DRAFTED |
+| 10 | `10-why-now.md` | Why Now (Close) | "Two Years of Stagnation. A Generation Waking Up." | ✅ LOCKED |
 
-| # | Slide | Headline | Status |
-|---|-------|----------|--------|
-| 01 | Problem | "Finding Home Shouldn't Feel Like This" | ✅ LOCKED |
-| 02 | Market | *(830K households, ₪46B TAM)* | ✅ LOCKED |
-| 03 | Competitors | "$1B Platform. 1.8 Stars." | ✅ LOCKED |
-| 04 | Business Model | "Pick Any Price. Everyone Wins." | ✅ LOCKED |
-| 05 | Why Now | "Two Years of Stagnation. A Generation Waking Up." | ✅ LOCKED |
+### Deferred Slides (Not in current pitch)
 
-### NEW: Operational Trust Chain Slides (06-10)
-
-| # | Slide | Headline (Hebrew) | Status |
-|---|-------|-------------------|--------|
-| 06 | Trust Chain | *"אין קסמים. יש מכונה."* | 📝 DRAFTED |
-| 07 | Who Does What | *"מי אחראי על מה. בדיוק."* | 📝 DRAFTED |
-| 08 | What Compounds | *"כל עסקה משפרת את הבאה."* | 📝 DRAFTED |
-| 09 | Why They Can't Copy | *"הם מגנים עליהם. אנחנו מגנים על הקשר."* | 📝 DRAFTED |
-| 10 | Relationship Onboarding | *"לא מתחילים מאפס."* | 📝 DRAFTED |
-
-### Closing Slides (Still Blocked)
-
-| # | Slide | Status | Blocker |
-|---|-------|--------|---------|
-| — | Traction | ⏳ BLOCKED | Needs MVP status, waitlist, LOIs |
-| — | Projections | ⏳ BLOCKED | Needs subscription model recalculation |
-| — | The Ask | ⏳ BLOCKED | Needs amount, use of funds, milestones |
-| — | Vision | ✅ LOCKED | "Rebuilding Rental Infrastructure" |
+| Slide | Status | Notes |
+|-------|--------|-------|
+| Traction | ⏳ DEFERRED | Needs MVP status, waitlist, LOIs |
+| Projections | ⏳ DEFERRED | Needs subscription model recalculation |
+| The Ask | ⏳ DEFERRED | Needs amount, use of funds, milestones |
+| Vision | ⏳ DEFERRED | "Rebuilding Rental Infrastructure" — may add as appendix |
 
 ---
 
@@ -126,29 +119,20 @@ Thin, red-haired, 27-year-old influencer who presents commercials for a *certain
 
 ## Files in This Directory
 
-### Core Slides
-| File | Contents | Status |
-|------|----------|--------|
-| `00-overview.md` | This file | — |
-| `01-problem.md` | Problem slide | ✅ LOCKED |
-| `02-market.md` | Market slide | ✅ LOCKED |
-| `03-competitors.md` | Competitors slide | ✅ LOCKED |
-| `04-business-model.md` | Business Model slide | ✅ LOCKED |
-| `05-why-now.md` | Why Now slide | ✅ LOCKED |
-
-### NEW: Operational Trust Chain Slides
-| File | Contents | Status |
-|------|----------|--------|
-| `06-trust-chain.md` | 8-step operational flow with trust mechanisms | 📝 DRAFTED |
-| `07-who-does-what.md` | Responsibility matrix (landlord/renter/Nester/rep) | 📝 DRAFTED |
-| `08-what-compounds.md` | Moat articulation (trust graph, learning, rankings, lock-in) | 📝 DRAFTED |
-| `09-why-they-cant-copy.md` | WeCheck contrast + behavioral competitors | 📝 DRAFTED |
-| `10-relationship-onboarding.md` | GTM: onboard existing pairs, not exclusivity | 📝 DRAFTED |
-
-### Supporting Files
-| File | Contents |
-|------|----------|
-| `maya-persona.md` | Maya character specification |
+| # | File | Contents | Status |
+|---|------|----------|--------|
+| — | `00-overview.md` | This file | — |
+| 01 | `01-problem.md` | Problem slide | ✅ LOCKED |
+| 02 | `02-trust-chain.md` | Trust Chain (Solution) — 8-step operational flow | 📝 DRAFTED |
+| 03 | `03-business-model.md` | Business Model slide | ✅ LOCKED |
+| 04 | `04-who-does-what.md` | Responsibility matrix | 📝 DRAFTED |
+| 05 | `05-competitors.md` | Competitors slide | ✅ LOCKED |
+| 06 | `06-why-they-cant-copy.md` | WeCheck contrast + behavioral competitors | 📝 DRAFTED |
+| 07 | `07-what-compounds.md` | Moat articulation | 📝 DRAFTED |
+| 08 | `08-market.md` | Market slide | ✅ LOCKED |
+| 09 | `09-relationship-onboarding.md` | GTM: relationship onboarding | 📝 DRAFTED |
+| 10 | `10-why-now.md` | Why Now (Close) | ✅ LOCKED |
+| — | `maya-persona.md` | Maya character specification | — |
 
 ---
 
