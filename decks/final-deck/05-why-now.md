@@ -43,7 +43,7 @@
 │        with transparent pricing, with reviews—                         │
 │                                                                         │
 │        They won't accept 1.8 stars.                                    │
-│        They won't pay ₪30,000 to move in.                              │
+│        They won't pay ₪30,0 00 to move in.                              │
 │        They won't tolerate 'technically illegal.'                      │
 │                                                                         │
 │        And they're waking up."                                             │
